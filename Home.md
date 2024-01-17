@@ -1,3 +1,47 @@
+## Table of contents
+
+- [Introduction](<Introduction.md>)
+  - [Welcome](<Welcome.md>)
+  - [What's new](<Whatsnew.md>)
+  - [Create Project](<CreateProject.md>)
+  - [Add Connection](<AddConnection.md>)
+  - [Add Device](<AddDevice.md>)
+  - [Add Tags](<AddTags.md>)
+  - [Add InternalTag](<AddInternalTag.md>)
+  - [Use VBScript script for InternalTag](<UseVBScriptscriptforInternalTag.md>)
+  - [C# Logging Script](<CLoggingScript.md>)
+  - [Start Fetching Data](<StartFetchingData.md>)
+- [Getting Started - Fenix Server](<GettingStartedFenixServer.md>)
+  - [Open Project](<OpenProject.md>)
+  - [Start Communcation](<StartCommuncation.md>)
+  - [Autorun](<Autorun.md>)
+    - [File Hierarchy](<FileHierarchy.md>)
+    - [Single Write / Read Request](<SingleWriteReadRequest.md>)
+    - [Custom Request](<CustomRequest.md>)
+    - [Connections](<Connections.md>)
+    - [Tags](<Tags.md>)
+    - [Events](<Events.md>)
+    - [Table](<Table.md>)
+    - [Graph](<Graph.md>)
+    - [Introduction](<Introduction2.md>)
+    - [Tags Visibility](<TagsVisibility.md>)
+    - [Sorting](<Sorting.md>)
+    - [Tag Value Display Formatting](<TagValueDisplayFormatting.md>)
+  - [ChartView](<ChartView.md>)
+  - [LoggerView](<LoggerView.md>)
+  - [Code Editor](<CodeEditor.md>)
+
+# Welcome
+
+Fenix is a software that has been designed to communicate with the industry devices. Currently Fenix supports the following drivers and features:
+
+&nbsp;
+
+* Modbus Master RTU
+* Modbus Master ASCII
+* Modbus Master TCP / IP
+* Siemens S7300/400
+* WWW Server (HTML / JSON)
 
 # Fenix Modbus
 
@@ -63,50 +107,71 @@ If required driver is installed in the system you can add new connection to syst
 
 
 
+# Fenix Server
 
 
 
+### Open Fenix Server
+
+There are several ways to start the program. The first method is to find a shortcut on the desktop. Shortcut indicates
+
+actual version of the program **\*Fenix \***. Double-click on the shortcut then the application will start. Shortcuts looks like picture below
+
+FENIX SERVER IS USED ONLY FOR PROJECT **READ ONLY** AND TEMPORARY CHANGES\!\!\! ALL CHANGES MUST BE DONE IN FENIX MANAGER\!\!\!
+
+![Image](<lib/NewItem36.png>)
 
 
-## Add Device
+The next way is find shortcut on Menu Start and double click on it then application will start. Picture below represent apparent in **\[Menu Start\]**.
+
+![Image](<lib/NewItem37.png>)
+
+
+Other way is go directly to installation location on hard drive and double click on the **FenixServer.exe**
+
+
+**Windows 7, 8, 8.1, 10**
+
+\<System Hard Drive\>\\Program Files (x86)\\D.G\\FenixServer.exe
+
+
+When you start application you should see window below:
+
+
+![Image](<lib/s\_MainWindow.png>)
+
+
+### &#50;. Open Project
+
+Choose **\[Open\]** from menu and select creted in Fenix Manger file **\*.psf** when you finshed project will be load to window
+
+![Image](<lib/s\_LoadedProject.png>)
+
+## File Hierarchy
+
+Structure below is created during project creating.
+
 &nbsp;
 
-Device object represents particular physical device with address in network.
+![Image](<lib/NewItem45.png>)
 
 &nbsp;
 
-![Image](<lib/m\_AddDevice.png>)
+**auth.html** - Server will show this page when user will not have authorization
 
+**favicon.ico** - Icon displayed by WebBrowser near to URL.
 
+**fenixlib.js** - Code related with data request
 
+**index.html** - Main page with all content
 
-## Add InternalTag
+**jquery-2.2.0** - JQuery library
 
-Internal Tags has been created for additional work. These tags are not related with communication, but only exists in Fenix memory. Only scripts can access to this tags. To create it&nbsp; select node **\<Internal Tags\>**&#8202;and follow picture below:
+**flot-0.8.3 -** Flot library (Chart functionality)
 
+**jquery-ui-1.11.4 -** JQuery user interface library
 
-![Image](<lib/m\_AddIntTags.png>)
-
-
-
-
-
-
-## Add Tags
-
-Select **\<Device\>** node click on the&nbsp; right button of the mouse and click **\[Add Tag\]**. You will see Window (picture below). Checked **\[Add Range\]** to add few tags and additionally fill how many you need.
-
-![Image](<lib/m\_AddTags.png>)
-
-We change name of the tags. To do this you need to click twice&nbsp; every tags and go to **\*Properties\*** and there change the name. New names (Temp1, Temp2, Temp3, Temp4, Temp5)
-
-![Image](<lib/m\_TagsChangeNames.png>)
-
-
-
-
-
-
+**script.js** - Place where you can create script and place for PageUI script.
 
 
 ## History
@@ -274,3 +339,49 @@ We change name of the tags. To do this you need to click twice&nbsp; every tags 
 - Update all libraries.
 - Add better color selecting in tags range.
 - Code
+
+
+# File Support
+# Fenix Version History
+
+## VER1
+- Fenix 1.4.0 
+- Fenix 1.4.1 
+- Fenix 1.4.2 
+- Fenix 1.4.3
+- Fenix 1.5.0
+
+## VER2
+- Fenix 2.0.0
+- Fenix 2.2.0
+- Fenix 2.3.0
+- Fenix 2.4.0
+- Fenix 2.5.0
+- Fenix 2.5.1
+
+## VER3
+- Fenix 2.6.0
+- Fenix 2.6.1
+- Fenix 2.6.2
+- Fenix 2.6.3
+- Fenix 2.6.4
+- Fenix 2.6.5
+- Fenix 2.6.6
+- Fenix 2.6.7
+
+## VER4
+- Fenix 2.6.7
+
+## VER5
+- Fenix 2.6.9
+- Fenix 3.0.0
+- Fenix 3.0.1
+
+## VER6
+- Fenix 3.0.2
+- Fenix 3.0.3
+- Fenix 3.0.4
+- Fenix 3.0.5
+- Fenix 3.0.6
+- Fenix 3.0.7
+
