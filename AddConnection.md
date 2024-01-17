@@ -1,7 +1,5 @@
 # Add Connection
 
-# Add Connection
-
 &nbsp;
 
 Before you start you must check drivers are installed in your system. Click **\[Tools -\> Driver Configuration\] and** you will see the window below:

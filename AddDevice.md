@@ -1,7 +1,4 @@
 # Add Device
-
-# Add Device
-
 &nbsp;
 
 Device object represents particular physical device with address in network.

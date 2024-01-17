@@ -1,7 +1,5 @@
 # Add Tags
 
-# Add Tags
-
 &nbsp;
 
 Select **\<Device\>** node click on the&nbsp; right button of the mouse and click **\[Add Tag\]**. You will see Window (picture below). Checked **\[Add Range\]** to add few tags and additionally fill how many you need.

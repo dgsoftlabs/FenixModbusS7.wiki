@@ -1,7 +1,5 @@
 # Add InternalTag
 
-# Add InternalTag
-
 &nbsp;
 
 Internal Tags has been created for additional work. These tags are not related with communication, but only exists in Fenix memory. Only scripts can access to this tags. To create it&nbsp; select node **\<Internal Tags\>**&#8202;and follow picture below:
