@@ -1,7 +1,5 @@
 # Graph
 
-# Graph
-
 Functionality is responsible to pool data from server for Graph. Function is invoke cyclically every 2000 ms. Fenix use FLOT library.Max. 10 lasts point can be displayed on Web Graph
 
 &nbsp;

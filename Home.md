@@ -1,19 +1,132 @@
-# Fenix Modbus 2.6.3
+
+# Fenix Modbus
+
+## Open Fenix Manager
+
+There are several ways to start the program. The first method is to find a shortcut on the desktop. Shortcut indicates actual version of the program Fenix. Application will start after the double-click on the shortcut . Shortcuts looks like picture below
+
+![Image](<lib/NewItem36.png>)
+
+The next way is find shortcut on Menu Start and double click on it then application will start. Picture below represent apparent in 
+
+### Menu Start.
+
+![Image](<lib/NewItem37.png>)
+
+Other way is go directly to installation location on hard drive and double click on the Fenix.exe Windows 7, 8, 8.1, 10**
+
+***\<System Hard Drive\>\\Program Files (x86)\\D.G\\Fenix.exe***
+
+After start of the application, you will see window shown below. On start Fenix will check updates on server. If your application won't be actual
+
+Fenix will tell you about it. If there are any updates on Status Strip you will see label Completed. There is a possibility check updates manually, you must click to Help-\>Check For Updates. To download you must go to Website: **http://sourceforge.net/projects/fenixmodbus/.**
+
+![Image](<lib/NewItem38.png>)
+
+Window below represent manual updates checking.
+
+![Image](<lib/NewItem39.png>)
+
+###Add New Project
+
+Click **New**, you will see window below. Fill all fields. Fields with **[*]** are required. If you want to use HttpServer,you need to leave c option **[Http Template -> Add files]** checked,then click save.
+
+![Image](<lib/m\_AddProject.png>)
+
+Fenix will ask you to give path location for project. Fenix will create appropriate files structure (if you selected \<Add Files\> option). Software has representation of this structure in **\[Solution Explorer\] **
+
+![Image](<lib/NewItem40.png>)
+
+
+If you just created project,and you want to change any parameters, you can easily change them using 
+
+**\[Properties\]**&nbsp;
+
+![Image](<lib/m\_ProjectProp.png>)
+
+
+## Add Connection
+
+Before you start you must check drivers are installed in your system. Click **\[Tools -\> Driver Configuration\] and** you will see the window below:
+
+You will find there information about&nbsp; already installed drivers in the system. Name, Version, Path. You can use this window to mange your drivers. Button reset is used&nbsp;
+
+to force Fenix to&nbsp; search for driver in path location during startup and rewrite configuration file for driver. Fenix use file&nbsp; \***GlobalConfiguration.xml\*** for&nbsp;
+
+loading driver to memory located in installation folder.
+
+![Image](<lib/NewItem32.png>)
+
+If required driver is installed in the system you can add new connection to system. Select **\<Project01\>** from **\*Solution Explorer\*,** click the right mouse button and select **\[Add Connection\]. Then** fill all fields and parameters and click save
+
+![Image](<lib/m\_AddConnection.png>)
+
+
+
+
+
+
+
+
+## Add Device
+&nbsp;
+
+Device object represents particular physical device with address in network.
+
+&nbsp;
+
+![Image](<lib/m\_AddDevice.png>)
+
+
+
+
+## Add InternalTag
+
+Internal Tags has been created for additional work. These tags are not related with communication, but only exists in Fenix memory. Only scripts can access to this tags. To create it&nbsp; select node **\<Internal Tags\>**&#8202;and follow picture below:
+
+
+![Image](<lib/m\_AddIntTags.png>)
+
+
+
+
+
+
+## Add Tags
+
+Select **\<Device\>** node click on the&nbsp; right button of the mouse and click **\[Add Tag\]**. You will see Window (picture below). Checked **\[Add Range\]** to add few tags and additionally fill how many you need.
+
+![Image](<lib/m\_AddTags.png>)
+
+We change name of the tags. To do this you need to click twice&nbsp; every tags and go to **\*Properties\*** and there change the name. New names (Temp1, Temp2, Temp3, Temp4, Temp5)
+
+![Image](<lib/m\_TagsChangeNames.png>)
+
+
+
+
+
+
+
+
+## History
+
+### Fenix Modbus 2.6.3
 - Fixed multi-window monitoring. Tags are better managed. Communication is related to the number of open windows.
 - Communication is optimized in relation to multi-window monitoring.
 - Added handling of deleting project elements through WebServer.
 - Added buttons in TableView for Boolean.
 - Possibility of editing in TableView.
 
-# Fenix Modbus 2.6.4
+### Fenix Modbus 2.6.4
 - Detected an issue with communication stopping after entering SetValue. Fixed.
 
-# Fenix Modbus 2.6.5
+### Fenix Modbus 2.6.5
 - After changing the value in TableView, the cell selection indicator goes to the first cell. Fixed.
 - Fixed the inability to change secAddress in TableView.
 - TableView added the ability to parameterize devices.
 
-# Fenix 2.6.6
+### Fenix 2.6.6
 - Added docking of windows.
 - Removed TrayIcon.
 - Removed Alignment Window.
@@ -23,55 +136,55 @@
 - Menu stack in sub-windows will have smaller icons.
 - Added current version label to the window.
 
-# Fenix 2.6.7
+### Fenix 2.6.7
 - Introduced global names for tags. Better selection for HttpServer.
 - Added code. When closing the Properties Manager and double-clicking on the treeView, there was an error. Added code to open propManager.
 - Added option to reset assemblyPath in AutoSearchDriver.
 - Changed Icon for ServerHttp.
 
-# Fenix 2.6.8
+### Fenix 2.6.8
 - Removed from the interfaceFolder structure.
 
-# Fenix 2.6.8
+### Fenix 2.6.8
 - Fixed scripts.
 - Added internals Tag.
 - Formatting displayed numbers for WebServer.
 - Tag - added linear scaling.
 
-# Fenix 2.6.9
+### Fenix 2.6.9
 - Added file handling through WebServer.
 - InternalsTag.
 
-# Fenix 3.0.0
+### Fenix 3.0.0
 - Output driver is an independent window.
 
-# Fenix 3.0.1
+### Fenix 3.0.1
 - Added the ability to format the tag value.
 - Option to enable output driver.
 - Fixed various errors.
 
-# Fenix 3.0.2
+### Fenix 3.0.2
 - Fixed problems with creating a new file.
 - Added renaming of the file when changing data in the program.
 - Added appropriate icons for files.
 - Script engine.
 
-# Fenix 3.0.3
+### Fenix 3.0.3
 - Optimization.
 
-# Fenix 3.0.4
+### Fenix 3.0.4
 - Added a new ZedGraph chart.
 - Code refactoring.
 
-# Fenix 3.0.5
+### Fenix 3.0.5
 - Fixed errors.
 - Work on the Scintilla editor.
 - Improved parameter work.
 
-# Fenix 3.0.6
+### Fenix 3.0.6
 - Work on the web server.
 
-# Fenix 3.0.7
+### Fenix 3.0.7
 - Change name description for Device Object - "Folder Name" to "Device Name".
 - Changes inside drivers (TCP/ RTU / ASCII) for better management of requests.
 - Change Window Management (Window starts at the bottom when opened).
@@ -81,7 +194,7 @@
 - Deleted Stack button from Output.
 - Added Help file.
 
-# Fenix 3.0.8
+### Fenix 3.0.8
 - Changed Framework version to .NET 4.6.
 - Changed algorithm for searching double Tags names during adding.
 - Repaired problems with sbyte type.
@@ -89,31 +202,31 @@
 - Code editor during startup chooses the right highlighting (JavaScript).
 - ASCII formatting.
 
-# Fenix 3.0.9
+### Fenix 3.0.9
 - Repaired bugs (During adding range tags, the name was not assigned).
 - Added new Siemens S7300/400 driver.
 - New design for TableView (WPF).
 - Simplified interface (removed some features).
 - Moved Start / Stop to Fenix Manager.
 
-# Fenix 3.1.0
+### Fenix 3.1.0
 - Added saving windows layout.
 - Problems with reading data higher than 16,000.
 - Repaired bugs.
 
-# Fenix 3.1.1
+### Fenix 3.1.1
 - Everything is WPF.
 - Lots of new things.
 
-# Fenix 3.1.2
+### Fenix 3.1.2
 - Bugs.
 - Database for Chart.
 - Bugs.
 
-# Fenix 3.1.6
+### Fenix 3.1.6
 - Used Metro UI.
 
-# Fenix 3.1.7
+### Fenix 3.1.7
 - Removed problem with names in Tag and InTag windows.
 - XML file and start removing *.psf.
 - Removed automatic save during close.
@@ -126,12 +239,12 @@
 - Update Newtonsoft.Json 9.0.1-beta -> 9.0.1.
 - Update System.Data.Sql 1.0.101 -> 1.0.102.
 
-# Fenix 3.1.8
+### Fenix 3.1.8
 - Database thread strongly overloaded the main thread. UI was hanging. Repaired.
 - Psf files not supported.
 - ZedGraph removed from the project.
 
-# Fenix 3.1.9
+### Fenix 3.1.9
 - Fenix didn't want to write data in S7 DB blocks. Repaired.
 - During creating Connection default parameters were given (not from windows). Repaired.
 - Local Help file was replaced by Website help.
@@ -147,7 +260,7 @@
 - Update SC-Script.bin 3.13.2 -> 3.14.
 - Update TaskScheduler 2.5.20 -> 2.5.21.
 
-# Fenix 3.2.0
+### Fenix 3.2.0
 - CommunicationView for Diff Time used "Integer greater than" filter.
 - Update DataGridExtension 1.0.33 -> 1.0.44.
 - Update MahApps.Metro 1.3.0 -> 1.4.0.
@@ -156,7 +269,7 @@
 - Update Newtonsoft.Json 9.0.1 -> 9.0.2.
 - Added a folder with logs for catching information about unhandled exceptions [Fenix Directory]\Logs.
 
-# Fenix 3.3.0
+### Fenix 3.3.0
 - Move to .NET framework 4.8.
 - Update all libraries.
 - Add better color selecting in tags range.
