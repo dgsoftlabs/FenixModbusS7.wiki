@@ -2,8 +2,6 @@
 
 Fenix is a software that has been designed to communicate with the industry devices. Currently Fenix supports the following drivers and features:
 
-&nbsp;
-
 * Modbus Master RTU
 * Modbus Master ASCII
 * Modbus Master TCP / IP
