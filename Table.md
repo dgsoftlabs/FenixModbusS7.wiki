@@ -1,7 +1,5 @@
 # Table
 
-# Table
-
 Functionality is responsible to pool data from server for Table. Function is invoke cyclically every 1000 ms.
 
 &nbsp;
@@ -228,8 +226,3 @@ $(document).ready(function pollTable(){
 
 \[{"tagName":"Tag0","areaData":"Coils","startData":0,"deviceAdress":1,"scAdres":0,"value":true,"formattedValue":"True","typeData":"BIT","description":""},{"tagName":"Tag1","areaData":"Coils","startData":1,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag2","areaData":"Coils","startData":2,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag3","areaData":"Coils","startData":3,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag4","areaData":"Coils","startData":4,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag5","areaData":"Coils","startData":5,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag6","areaData":"Coils","startData":6,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag7","areaData":"Coils","startData":7,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag8","areaData":"Coils","startData":8,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag9","areaData":"Coils","startData":9,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""}\]
 
-&nbsp;
-
-
-***
-_Created with the Personal Edition of HelpNDoc: [Easily Add Encryption and Password Protection to Your PDFs](<https://www.helpndoc.com/step-by-step-guides/how-to-generate-an-encrypted-password-protected-pdf-document/>)_

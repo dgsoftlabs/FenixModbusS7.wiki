@@ -36,5 +36,3 @@ Editor was created to display tags in table. Editor allow you to change main par
 
 **Description** -&nbsp; &nbsp; Filed contain description data provided by user.
 
-***
-_Created with the Personal Edition of HelpNDoc: [What is a Help Authoring tool?](<https://www.helpauthoringsoftware.com/articles/what-is-a-help-authoring-tool/>)_

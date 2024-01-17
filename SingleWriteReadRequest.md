@@ -122,6 +122,3 @@ User &nbsp; &nbsp; &nbsp; &nbsp; - Current logged user in Fenix Server&nbsp; &nb
 
 Machine &nbsp; &nbsp; - Machine name where the Fenix Server is installed&nbsp; &nbsp; \<div class="Machine"\>\</div\>
 
-
-***
-_Created with the Personal Edition of HelpNDoc: [What is a Help Authoring tool?](<https://www.helpauthoringsoftware.com>)_

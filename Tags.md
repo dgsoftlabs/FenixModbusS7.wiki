@@ -85,6 +85,3 @@ Tags\["Tag0"\].formattedValue
 Tags\["Tag0"\].typeData
 
 Tags\["Tag0"\].description
-
-***
-_Created with the Personal Edition of HelpNDoc: [Ensure High-Quality Documentation with HelpNDoc's Hyperlink and Library Item Reports](<https://www.helpndoc.com/feature-tour/advanced-project-analyzer/>)_

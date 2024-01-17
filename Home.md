@@ -151,11 +151,7 @@ Choose **\[Open\]** from menu and select creted in Fenix Manger file **\*.psf** 
 
 Structure below is created during project creating.
 
-&nbsp;
-
 ![Image](<lib/NewItem45.png>)
-
-&nbsp;
 
 **auth.html** - Server will show this page when user will not have authorization
 

@@ -93,30 +93,13 @@ This setting show you how you can get ASCII code from remote device using format
 
 ![Image](<lib/NewItem10.png>)![Image](<lib/NewItem11.png>)
 
-&nbsp;
-
-&nbsp;
-
 **Display Data**
 
 ### ![Image](<lib/NewItem12.png>)
 
-&nbsp;
-
 # Configuration Example
-
-&nbsp;
-
-&nbsp;
 
 ![Image](<lib/NewItem8.png>)
 
-&nbsp;
-
 ![Image](<lib/NewItem7.png>)
 
-&nbsp;
-
-
-***
-_Created with the Personal Edition of HelpNDoc: [Full-featured EPub generator](<https://www.helpndoc.com/create-epub-ebooks>)_

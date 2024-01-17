@@ -122,17 +122,10 @@ public class Script : ScriptModel
 
 }
 
-&nbsp;
 
 This script will be logging all Tags int to **C://logg.csv.** Script will start when you start any editor (TableView, ChartView).
 
-&nbsp;
 
 ![Image](<lib/m\_ScriptViz.png>)
 
-&nbsp;
-
 Model script has implemented Write Method. This method is created due to communicate script with the user. All information you can watch in **\*Output\*** window.
-
-***
-_Created with the Personal Edition of HelpNDoc: [Converting Word Docs to eBooks Made Easy with HelpNDoc](<https://www.helpndoc.com/step-by-step-guides/how-to-convert-a-word-docx-file-to-an-epub-or-kindle-ebook/>)_
