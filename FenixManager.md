@@ -1,3 +1,172 @@
+# Fenix Modbus
+
+## Open Fenix Manager
+
+There are several ways to start the program. The first method is to find a shortcut on the desktop. Shortcut indicates actual version of the program Fenix. Application will start after the double-click on the shortcut . Shortcuts looks like picture below
+
+![Image](<lib/NewItem36.png>)
+
+The next way is find shortcut on Menu Start and double click on it then application will start. Picture below represent apparent in 
+
+### Menu Start.
+
+![Image](<lib/NewItem37.png>)
+
+Other way is go directly to installation location on hard drive and double click on the Fenix.exe Windows 7, 8, 8.1, 10**
+
+***\<System Hard Drive\>\\Program Files (x86)\\D.G\\Fenix.exe***
+
+After start of the application, you will see window shown below. On start Fenix will check updates on server. If your application won't be actual
+
+Fenix will tell you about it. If there are any updates on Status Strip you will see label Completed. There is a possibility check updates manually, you must click to Help-\>Check For Updates. To download you must go to Website: **http://sourceforge.net/projects/fenixmodbus/.**
+
+![Image](<lib/NewItem38.png>)
+
+Window below represent manual updates checking.
+
+![Image](<lib/NewItem39.png>)
+
+###Add New Project
+
+Click **New**, you will see window below. Fill all fields. Fields with **[*]** are required. If you want to use HttpServer,you need to leave c option **[Http Template -> Add files]** checked,then click save.
+
+![Image](<lib/m\_AddProject.png>)
+
+Fenix will ask you to give path location for project. Fenix will create appropriate files structure (if you selected \<Add Files\> option). Software has representation of this structure in **\[Solution Explorer\] **
+
+![Image](<lib/NewItem40.png>)
+
+
+If you just created project,and you want to change any parameters, you can easily change them using 
+
+**\[Properties\]**&nbsp;
+
+![Image](<lib/m\_ProjectProp.png>)
+
+
+## Add Connection
+
+Before you start you must check drivers are installed in your system. Click **\[Tools -\> Driver Configuration\] and** you will see the window below:
+
+You will find there information about&nbsp; already installed drivers in the system. Name, Version, Path. You can use this window to mange your drivers. Button reset is used&nbsp;
+
+to force Fenix to&nbsp; search for driver in path location during startup and rewrite configuration file for driver. Fenix use file&nbsp; \***GlobalConfiguration.xml\*** for&nbsp;
+
+loading driver to memory located in installation folder.
+
+![Image](<lib/NewItem32.png>)
+
+If required driver is installed in the system you can add new connection to system. Select **\<Project01\>** from **\*Solution Explorer\*,** click the right mouse button and select **\[Add Connection\]. Then** fill all fields and parameters and click save
+
+![Image](<lib/m\_AddConnection.png>)
+
+# Introduction
+
+Editor was created to display tags in table. Editor allow you to change main parameters form there, observe value and set value.
+
+&nbsp;
+
+![Image](<lib/NewItem31.png>)
+
+&nbsp;
+
+&nbsp;
+
+**Color** - &nbsp; &nbsp; &nbsp; &nbsp; Colorizing is used to easily identified tag. Color are set in ChartView as well.
+
+**Tag Name** -&nbsp; &nbsp; Global tag name (should be unique in project). Fenix will not allow you to use two the same name in one project.
+
+**DB** - &nbsp; &nbsp; &nbsp; &nbsp; Used only for Siemens S7/300/400 drivers. Parameter is used to set DataBlock address.
+
+**Start** - &nbsp; &nbsp; &nbsp; &nbsp; Address from driver will start fetch data for this tag.
+
+**Bit / Byte** -&nbsp; &nbsp; Second address for fetch data. For example if you will try get third BIT from second register \[16bit\] you will use Start-\>2 and Bit/Byte-\>3.
+
+**Data Type** -&nbsp; &nbsp; This parameter allow you to choose data type. After when driver fill get data from device will convert it into this data type.
+
+**Memory Area** -&nbsp; &nbsp; Parameter to inform driver which part of memory should be fetch.
+
+**Bytes Order** -&nbsp; &nbsp; Parameter is used to inform driver how order fetched data before converting into selected data type.
+
+**Value** - &nbsp; &nbsp; Field is used to show actual value.
+
+**Progress** - &nbsp; &nbsp; Filed contain progress bar which indicate status of the driver
+
+**Set Value** -&nbsp; &nbsp; &nbsp; Used to set data in remote deice
+
+**Description** -&nbsp; &nbsp; Filed contain description data provided by user.
+
+
+
+
+# Tags Visibility
+
+## Tags Show / Hide
+
+Parameter below give you possibility to show or hide tag in TableView
+
+
+
+![Image](<lib/NewItem14.png>)
+
+
+
+# Start Communcation
+
+Before you start you must check few parameters. Firstly you must choose with access you prefer (with password or not password) **\[02 Authentication\]**. We will use **\[Basic\]** with password.
+
+We must add user ant their password for access to do this follow procedure below:
+
+![Image](<lib/s\_AddUser.png>)
+
+Everything you can do from Fenix Manager.
+
+
+Window **\*Connections\*** show all connection:
+
+&#49;. \[**Fenix Server\]** Connection between Server and WebBrowser
+
+&#50;. **\[pl001\]** Connection between Server and Remote Modbus Device
+
+![Image](<lib/s\_startComm.png>)
+
+To start communication click to button start:
+
+![Image](<lib/s\_BtStart.png>)
+
+Communication started, go to WebBroser in URL write **http://127.0.0.1** or **http://localhost** typed password and you should see screen below:
+
+![Image](<lib/s\_Webbrowser.png>)
+
+
+# Start Fetching Data
+
+1. Select node to show observation&nbsp; level
+2. Choose appropriate editor. Editor should open
+3. Start / Stop Communication (selected node)
+4. Start / Stop Communication (all drivers)
+5. TableView
+6. ChartView
+
+![Image](<lib/NewItem41.png>)
+
+# Use VBScript script for InternalTag
+
+Before you start to create script, you must add timer, which will be invoke script to certain period cyclically **\[02 Time \[ms\]\].** To add timer double click to **\<Internal Tags\>** node and go to **\*Properties\***&nbsp; and follow picture below:
+
+
+
+![Image](<lib/m\_AddTimerToScript.png>)
+
+
+
+Add script **(GetTag("Temp1") +GetTag("Temp2")+GetTag("Temp3")+GetTag("Temp4")+GetTag("Temp5")) / 5** you must double click to node **\<Average\>** and go to **\*Properties\*** and follow picture below:
+
+
+
+![Image](<lib/m\_AddIntTagScript.png>)
+
+
 # Tag Value Display Formatting
 
 # Usage
