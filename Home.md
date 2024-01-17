@@ -9,7 +9,7 @@ Fenix is a software that has been designed to communicate with the industry devi
 * WWW Server (HTML / JSON)
 
 
-## History
+# History
 
 Fenix Modbus 2.6.3
 - Fixed multi-window monitoring. Tags are better managed. Communication is related to the number of open windows.
