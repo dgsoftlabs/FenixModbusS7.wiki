@@ -172,22 +172,22 @@ Structure below is created during project creating.
 
 ## History
 
-### Fenix Modbus 2.6.3
+Fenix Modbus 2.6.3
 - Fixed multi-window monitoring. Tags are better managed. Communication is related to the number of open windows.
 - Communication is optimized in relation to multi-window monitoring.
 - Added handling of deleting project elements through WebServer.
 - Added buttons in TableView for Boolean.
 - Possibility of editing in TableView.
 
-### Fenix Modbus 2.6.4
+Fenix Modbus 2.6.4
 - Detected an issue with communication stopping after entering SetValue. Fixed.
 
-### Fenix Modbus 2.6.5
+Fenix Modbus 2.6.5
 - After changing the value in TableView, the cell selection indicator goes to the first cell. Fixed.
 - Fixed the inability to change secAddress in TableView.
 - TableView added the ability to parameterize devices.
 
-### Fenix 2.6.6
+Fenix 2.6.6
 - Added docking of windows.
 - Removed TrayIcon.
 - Removed Alignment Window.
@@ -197,55 +197,55 @@ Structure below is created during project creating.
 - Menu stack in sub-windows will have smaller icons.
 - Added current version label to the window.
 
-### Fenix 2.6.7
+Fenix 2.6.7
 - Introduced global names for tags. Better selection for HttpServer.
 - Added code. When closing the Properties Manager and double-clicking on the treeView, there was an error. Added code to open propManager.
 - Added option to reset assemblyPath in AutoSearchDriver.
 - Changed Icon for ServerHttp.
 
-### Fenix 2.6.8
+Fenix 2.6.8
 - Removed from the interfaceFolder structure.
 
-### Fenix 2.6.8
+Fenix 2.6.8
 - Fixed scripts.
 - Added internals Tag.
 - Formatting displayed numbers for WebServer.
 - Tag - added linear scaling.
 
-### Fenix 2.6.9
+Fenix 2.6.9
 - Added file handling through WebServer.
 - InternalsTag.
 
-### Fenix 3.0.0
+Fenix 3.0.0
 - Output driver is an independent window.
 
-### Fenix 3.0.1
+Fenix 3.0.1
 - Added the ability to format the tag value.
 - Option to enable output driver.
 - Fixed various errors.
 
-### Fenix 3.0.2
+Fenix 3.0.2
 - Fixed problems with creating a new file.
 - Added renaming of the file when changing data in the program.
 - Added appropriate icons for files.
 - Script engine.
 
-### Fenix 3.0.3
+Fenix 3.0.3
 - Optimization.
 
-### Fenix 3.0.4
+Fenix 3.0.4
 - Added a new ZedGraph chart.
 - Code refactoring.
 
-### Fenix 3.0.5
+Fenix 3.0.5
 - Fixed errors.
 - Work on the Scintilla editor.
 - Improved parameter work.
 
-### Fenix 3.0.6
+Fenix 3.0.6
 - Work on the web server.
 
-### Fenix 3.0.7
+Fenix 3.0.7
 - Change name description for Device Object - "Folder Name" to "Device Name".
 - Changes inside drivers (TCP/ RTU / ASCII) for better management of requests.
 - Change Window Management (Window starts at the bottom when opened).
@@ -255,7 +255,7 @@ Structure below is created during project creating.
 - Deleted Stack button from Output.
 - Added Help file.
 
-### Fenix 3.0.8
+Fenix 3.0.8
 - Changed Framework version to .NET 4.6.
 - Changed algorithm for searching double Tags names during adding.
 - Repaired problems with sbyte type.
@@ -263,31 +263,31 @@ Structure below is created during project creating.
 - Code editor during startup chooses the right highlighting (JavaScript).
 - ASCII formatting.
 
-### Fenix 3.0.9
+Fenix 3.0.9
 - Repaired bugs (During adding range tags, the name was not assigned).
 - Added new Siemens S7300/400 driver.
 - New design for TableView (WPF).
 - Simplified interface (removed some features).
 - Moved Start / Stop to Fenix Manager.
 
-### Fenix 3.1.0
+Fenix 3.1.0
 - Added saving windows layout.
 - Problems with reading data higher than 16,000.
 - Repaired bugs.
 
-### Fenix 3.1.1
+Fenix 3.1.1
 - Everything is WPF.
 - Lots of new things.
 
-### Fenix 3.1.2
+Fenix 3.1.2
 - Bugs.
 - Database for Chart.
 - Bugs.
 
-### Fenix 3.1.6
+Fenix 3.1.6
 - Used Metro UI.
 
-### Fenix 3.1.7
+Fenix 3.1.7
 - Removed problem with names in Tag and InTag windows.
 - XML file and start removing *.psf.
 - Removed automatic save during close.
@@ -300,12 +300,12 @@ Structure below is created during project creating.
 - Update Newtonsoft.Json 9.0.1-beta -> 9.0.1.
 - Update System.Data.Sql 1.0.101 -> 1.0.102.
 
-### Fenix 3.1.8
+Fenix 3.1.8
 - Database thread strongly overloaded the main thread. UI was hanging. Repaired.
 - Psf files not supported.
 - ZedGraph removed from the project.
 
-### Fenix 3.1.9
+Fenix 3.1.9
 - Fenix didn't want to write data in S7 DB blocks. Repaired.
 - During creating Connection default parameters were given (not from windows). Repaired.
 - Local Help file was replaced by Website help.
@@ -321,7 +321,7 @@ Structure below is created during project creating.
 - Update SC-Script.bin 3.13.2 -> 3.14.
 - Update TaskScheduler 2.5.20 -> 2.5.21.
 
-### Fenix 3.2.0
+Fenix 3.2.0
 - CommunicationView for Diff Time used "Integer greater than" filter.
 - Update DataGridExtension 1.0.33 -> 1.0.44.
 - Update MahApps.Metro 1.3.0 -> 1.4.0.
@@ -330,24 +330,24 @@ Structure below is created during project creating.
 - Update Newtonsoft.Json 9.0.1 -> 9.0.2.
 - Added a folder with logs for catching information about unhandled exceptions [Fenix Directory]\Logs.
 
-### Fenix 3.3.0
+Fenix 3.3.0
 - Move to .NET framework 4.8.
 - Update all libraries.
 - Add better color selecting in tags range.
 - Code
 
 
-# File Support
-# Fenix Version History
 
-## VER1
+# Fenix Version History & Files
+
+VER1
 - Fenix 1.4.0 
 - Fenix 1.4.1 
 - Fenix 1.4.2 
 - Fenix 1.4.3
 - Fenix 1.5.0
 
-## VER2
+VER2
 - Fenix 2.0.0
 - Fenix 2.2.0
 - Fenix 2.3.0
@@ -355,7 +355,7 @@ Structure below is created during project creating.
 - Fenix 2.5.0
 - Fenix 2.5.1
 
-## VER3
+VER3
 - Fenix 2.6.0
 - Fenix 2.6.1
 - Fenix 2.6.2
@@ -365,19 +365,18 @@ Structure below is created during project creating.
 - Fenix 2.6.6
 - Fenix 2.6.7
 
-## VER4
+VER4
 - Fenix 2.6.7
 
-## VER5
+VER5
 - Fenix 2.6.9
 - Fenix 3.0.0
 - Fenix 3.0.1
 
-## VER6
+VER6
 - Fenix 3.0.2
 - Fenix 3.0.3
 - Fenix 3.0.4
 - Fenix 3.0.5
 - Fenix 3.0.6
 - Fenix 3.0.7
-
