@@ -1,6 +1,5 @@
 # Fenix Server
 
-
 ### Open Fenix Server
 
 There are several ways to start the program. The first method is to find a shortcut on the desktop. Shortcut indicates
