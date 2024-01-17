@@ -1,9 +1,5 @@
 # Use VBScript script for InternalTag
 
-# Use VBScript script for InternalTag
-
-
-
 Before you start to create script, you must add timer, which will be invoke script to certain period cyclically **\[02 Time \[ms\]\].** To add timer double click to **\<Internal Tags\>** node and go to **\*Properties\***&nbsp; and follow picture below:
 
 

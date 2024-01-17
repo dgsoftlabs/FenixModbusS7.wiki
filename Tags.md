@@ -1,9 +1,5 @@
 # Tags
 
-# Tags
-
-&nbsp;
-
 Inside **fenixlib.js** was implemented mechanism for refreshing Tags objects.
 
 &nbsp;

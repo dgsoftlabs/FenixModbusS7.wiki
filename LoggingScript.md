@@ -1,4 +1,3 @@
-# C# Logging Script
 
 # C# Logging Script
 
