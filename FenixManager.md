@@ -1,4 +1,3 @@
-# Fenix Modbus
 
 ## Open Fenix Manager
 
