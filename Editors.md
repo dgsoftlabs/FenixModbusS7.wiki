@@ -1,77 +1,85 @@
-## Editors
+## TableView
 
-### TableView
+The dedicated editor has been crafted to present tags in a tabular format, providing users with a comprehensive interface for managing and interacting with tags in their project. This powerful tool not only enhances the visualization of tags but also facilitates real-time adjustments and observations.
+
+### Key Features:
+
+1. **Table Display:**
+   - The editor organizes tags in a structured table format for easy accessibility and clear presentation.
+
+2. **Parameter Modification:**
+   - Users can conveniently change the main parameters of each tag directly within the editor. This includes modifying properties such as color, tag name, data type, and more.
+
+3. **Observation of Values:**
+   - Real-time observation of tag values is a crucial aspect of the editor. Users can monitor the current state of tags, aiding in troubleshooting and data analysis.
+
+4. **Value Configuration:**
+   - Beyond observation, the editor allows users to actively set new values for tags. This dynamic capability is essential for tasks such as remote device configuration or quick adjustments in industrial settings.
+
+5. **Colorization for Identification:**
+   - The inclusion of colorization enhances user experience by providing a visual cue for easy identification of different tags. Colors can be customized and are also reflected in the ChartView.
+
+6. **Global Tag Naming:**
+   - Each tag requires a global name, ensuring uniqueness within the project. Fenix enforces this rule to prevent naming conflicts, fostering a well-organized and error-free project structure.
+
+7. **Siemens S7/300/400 Support:**
+   - For users employing Siemens S7/300/400 drivers, the editor includes a dedicated parameter (DB) for setting the DataBlock address. This ensures seamless integration and compatibility.
+
+8. **Byte and Bit Addressing:**
+   - To cater to the nuances of different devices, the editor supports specifying both start addresses and bit/byte addressing. This flexibility is particularly useful when dealing with diverse industrial protocols.
+
+9. **Data Type Selection:**
+   - The editor allows users to choose the data type for each tag. Upon fetching data from the device, the driver converts it into the selected data type, ensuring consistency and compatibility.
+
+10. **Memory Area Specification:**
+    - Users can inform the driver about the specific part of memory to fetch, enhancing precision and efficiency in data retrieval.
+
+11. **Bytes Order Configuration:**
+    - To accommodate variations in data storage, the bytes order parameter is included, ensuring that fetched data is correctly ordered before conversion.
+
+12. **Progress Monitoring:**
+    - A progress bar is included in the editor to visually indicate the status of the driver, providing users with insights into ongoing operations.
+
+13. **Description Field:**
+    - Each tag includes a description field where users can provide additional context or information. This aids in documentation and improves overall project understanding.
+
+This comprehensive editor stands as a pivotal component in the Fenix software suite, offering an intuitive and efficient solution for managing and interacting with industrial tags. Whether it's configuring parameters, monitoring values, or actively setting new data, the editor streamlines the workflow for users in industrial automation settings.
+
 
 Editor was created to display tags in table. Editor allow you to change main parameters form there, observe value and set value.
 
 ![Image](<lib/NewItem31.png>)
 
-**Color** - &nbsp; &nbsp; &nbsp; &nbsp; Colorizing is used to easily identified tag. Color are set in ChartView as well.
-
-**Tag Name** -&nbsp; &nbsp; Global tag name (should be unique in project). Fenix will not allow you to use two the same name in one project.
-
-**DB** - &nbsp; &nbsp; &nbsp; &nbsp; Used only for Siemens S7/300/400 drivers. Parameter is used to set DataBlock address.
-
-**Start** - &nbsp; &nbsp; &nbsp; &nbsp; Address from driver will start fetch data for this tag.
-
-**Bit / Byte** -&nbsp; &nbsp; Second address for fetch data. For example if you will try get third BIT from second register \[16bit\] you will use Start-\>2 and Bit/Byte-\>3.
-
-**Data Type** -&nbsp; &nbsp; This parameter allow you to choose data type. After when driver fill get data from device will convert it into this data type.
-
-**Memory Area** -&nbsp; &nbsp; Parameter to inform driver which part of memory should be fetch.
-
-**Bytes Order** -&nbsp; &nbsp; Parameter is used to inform driver how order fetched data before converting into selected data type.
-
-**Value** - &nbsp; &nbsp; Field is used to show actual value.
-
-**Progress** - &nbsp; &nbsp; Filed contain progress bar which indicate status of the driver
-
-**Set Value** -&nbsp; &nbsp; &nbsp; Used to set data in remote deice
-
-**Description** -&nbsp; &nbsp; Filed contain description data provided by user.
+| Parameter      | Description                                                                                                     |
+|----------------|-----------------------------------------------------------------------------------------------------------------|
+| **Color**      | Colorizing is used to easily identify tags. Colors are set in ChartView as well.                                |
+| **Tag Name**   | Global tag name (should be unique in the project). Fenix will not allow you to use two of the same names in one project. |
+| **DB**         | Used only for Siemens S7/300/400 drivers. The parameter is used to set the DataBlock address.                     |
+| **Start**      | Address from which the driver will start fetching data for this tag.                                              |
+| **Bit / Byte** | Second address for fetching data. For example, if you try to get the third BIT from the second register [16bit], use Start->2 and Bit/Byte->3. |
+| **Data Type**  | This parameter allows you to choose a data type. After the driver fetches data from the device, it will convert it into this data type. |
+| **Memory Area**| Parameter to inform the driver which part of memory should be fetched.                                             |
+| **Bytes Order**| Parameter is used to inform the driver how to order fetched data before converting it into the selected data type.|
+| **Value**      | Field is used to show the actual value.                                                                          |
+| **Progress**   | Field contains a progress bar indicating the status of the driver.                                                |
+| **Set Value**  | Used to set data in the remote device.                                                                           |
+| **Description**| Field contains description data provided by the user.                                                            |
 
 
-### Tags Visibility
+## Tags Visibility
 
 Parameter below give you possibility to show or hide tag in TableView
 
 ![Image](<lib/NewItem14.png>)
 
-### Start Communcation
+## Tag Value Display Formatting
 
-Before you start you must check few parameters. Firstly you must choose with access you prefer (with password or not password) **\[02 Authentication\]**. We will use **\[Basic\]** with password.
-
-We must add user ant their password for access to do this follow procedure below:
-
-![Image](<lib/s\_AddUser.png>)
-
-Everything you can do from Fenix Manager.
-
-
-Window **\*Connections\*** show all connection:
-
-&#49;. \[**Fenix Server\]** Connection between Server and WebBrowser
-
-&#50;. **\[pl001\]** Connection between Server and Remote Modbus Device
-
-![Image](<lib/s\_startComm.png>)
-
-To start communication click to button start:
-
-![Image](<lib/s\_BtStart.png>)
-
-Communication started, go to WebBroser in URL write **http://127.0.0.1** or **http://localhost** typed password and you should see screen below:
-
-![Image](<lib/s\_Webbrowser.png>)
-
-### Tag Value Display Formatting
-
-Fenix allow you to format display value in different ways. You can use formating string to control display.
+Fenix allow you to format display value in different ways. You can use formatting string to control display.
 
 ![Image](<lib/NewItem13.png>)
 
 
-#### Standard Numeric Format Strings
+### Standard Numeric Format Strings
 
 Standard numeric format strings are used to format common numeric types. A standard numeric format string takes the form Axx, where:
 
@@ -98,37 +106,26 @@ Example:&nbsp; &nbsp; Format Value - \> {0:00.00}, {0:(###) ###-####}, {0:\[##-#
 |  **'string' "string"** Literal string delimiter Indicates that the enclosed characters should be copied to the result string unchanged. 68 ("# ' degrees'") -\> 68 degrees 68 ("#' degrees'") -\> 68 degrees |  **; Section separator** Defines sections with separate format strings for positive, negative, and zero numbers. 12.345 ("#0.0#;(#0.0#);-\\0-") -\> 12.35 0 ("#0.0#;(#0.0#);-\\0-") -\> -0- -12.345 ("#0.0#;(#0.0#);-\\0-") -\> (12.35) 12.345 ("#0.0#;(#0.0#)") -\> 12.35 0 ("#0.0#;(#0.0#)") -\> 0.0 -12.345 ("#0.0#;(#0.0#)") -\> (12.35) |  **Other** All other characters The character is copied to the result string unchanged. 68 ("# °") -\> 68 ° | &nbsp; |
 
 
-&nbsp;
+### ASCII
 
-#### ASCII
+#### Method1
 
-##### Method1
-
-Using formating string {0:ASCII} its working with all types.
-
-&nbsp;
+Using formatting string {0:ASCII} its working with all types.
 
 ![Image](<lib/NewItem30.png>)
 
-&nbsp;
 
 ![Image](<lib/NewItem29.png>)
 
-&nbsp;
 
-##### Method2
+#### Method2
 
-This setting show you how you can get ASCII code from remote device using formating and VBScript.
-
+This setting show you how you can get ASCII code from remote device using formatting and VBScript.
 
 
 **Internal Tags**
 
-&nbsp;
-
 ![Image](<lib/NewItem1.png>)![Image](<lib/NewItem2.png>)
-
-&nbsp;
 
 **Tags Settings**
 
@@ -138,7 +135,7 @@ This setting show you how you can get ASCII code from remote device using format
 
 ![Image](<lib/NewItem12.png>)
 
-### Configuration Example
+## Configuration Example
 
 ![Image](<lib/NewItem8.png>)
 
