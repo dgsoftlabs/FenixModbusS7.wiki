@@ -8,10 +8,11 @@ The Fenix is a software that has been designed to communicate with the industry 
 * Siemens S7300/400
 * WWW Server (HTML / JSON)
 
-[Fenix Manager Documentation](https://github.com/DanielSan1000/Fenix-Modbus/wiki/FenixManager)
-[FenixServer Documentation](https://github.com/DanielSan1000/Fenix-Modbus/wiki/FenixServer)
-[Editors Documentation](https://github.com/DanielSan1000/Fenix-Modbus/wiki/FenixServer)
+# Links
 
+**[FenixManager Documentation](https://github.com/DanielSan1000/Fenix-Modbus/wiki/FenixManager)**<br>
+**[FenixServer Documentation](https://github.com/DanielSan1000/Fenix-Modbus/wiki/FenixServer)**<br>
+**[Editors Documentation](https://github.com/DanielSan1000/Fenix-Modbus/wiki/FenixServer)**
 
 # History
 
@@ -174,7 +175,6 @@ Fenix 3.2.0
 - Added a folder with logs for catching information about unhandled exceptions [Fenix Directory]\Logs.
 
 Fenix 3.3.0
-- Move to .NET framework 4.8.
+- Move to .NET framework 4.8
 - Update all libraries.
-- Add better color selecting in tags range.
-- Code
+- Add better colorizing selecting in tags range.
