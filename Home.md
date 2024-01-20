@@ -8,8 +8,9 @@ The Fenix is a software that has been designed to communicate with the industry 
 * Siemens S7300/400
 * WWW Server (HTML / JSON)
 
-[Fenix Manager Documentation](FenixManager.md)
-[FenixServer Documentation](FenixServer.md)
+[Fenix Manager Documentation](https://github.com/DanielSan1000/Fenix-Modbus/wiki/FenixManager)
+[FenixServer Documentation](https://github.com/DanielSan1000/Fenix-Modbus/wiki/FenixServer)
+[Editors Documentation](https://github.com/DanielSan1000/Fenix-Modbus/wiki/FenixServer)
 
 
 # History
