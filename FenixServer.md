@@ -1,4 +1,4 @@
-## Start Fenix Server
+# Run Fenix Server
 
 There are several ways to start the program. The first method is to find a shortcut on the desktop. Shortcut indicates
 
@@ -53,7 +53,7 @@ Structure below is created during project creating.
 
 **script.js** - Place where you can create script and place for PageUI script.
 
-### Start Communication
+## Start Communication
 
 Before you start you must check few parameters. Firstly you must choose with access you prefer (with password or not password) **\[02 Authentication\]**. We will use **\[Basic\]** with password.
 
@@ -95,7 +95,6 @@ During start windows Fenix will start and will load last project. Project path i
 
 Path is updated every time when user open project by Fenix Server or Fenix Manager.
 
-
 # Connections
 
 **Request**
@@ -121,7 +120,7 @@ $(document).ready(function ConnectionsReadPoll() {
 
 &nbsp;
 
-***Refresh Connections
+**Refresh Connections**
 
 ``` javascript
 $(document).ready(function ConnectionsReadPoll() {
@@ -253,8 +252,6 @@ $(document).ready(function EventsReadPoll() {
 
 **Server Response:**
 
-&nbsp;
-
 ```json
 [
   {
@@ -306,7 +303,7 @@ $(function() {
 
 # Single Write / Read Request
 
-### Logic Behind
+## Logic Behind
 
 Fenix use logic behind created in JQuery to get/send data from/to server. This chapter described single request (one request for single object). Code1 is invoked during first page loading and is responsible to find all \<input class="Tag" id="???"\> and make relation with "Tag". This code attach event handler for ENTER button. Simply is used for writing tag value. Code2 is responsible for reading objects and is invoked cyclically. Time depend on value type in function setTimeout&nbsp; in \[ms\].
 
