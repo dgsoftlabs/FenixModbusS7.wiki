@@ -161,26 +161,25 @@ $(document).ready(function ConnectionsReadPoll() {
 **Example (JQuery / JavaScript usage):**
 
 ```javascript
-Connections\["pl001"\].connectionName
+Connections["pl001"].connectionName
 
-Connections\["pl001"\].DriverName
+Connections["pl001"].DriverName
 
-Connections\["pl001"\].isLive
+Connections["pl001"].isLive
 
-Connections\["pl001"\].driverParam.Ip
+Connections["pl001"].driverParam.Ip
 
-Connections\["pl001"\].driverParam.Port
+Connections["pl001"].driverParam.Port
 
-Connections\["pl001"\].driverParam.Timeout
+Connections["pl001"].driverParam.Timeout
 
-Connections\["pl001"\].driverParam.ReplyTime
+Connections["pl001"].driverParam.ReplyTime
 
 ```
 
 # Graph
 
 Functionality is responsible to pool data from server for Graph. Function is invoke cyclically every 2000 ms. Fenix use FLOT library.Max. 10 lasts point can be displayed on Web Graph
-
 
 ### Request
 
@@ -229,40 +228,9 @@ $(document).ready(function pollGraph(){
 
 # Events
 
-
 The code below is using to fetch data form Fenix Server relented with Events.
 
 **Server Request:**
-
-//REFRESH EVENTS
-
-$(document).ready(function EventsReadPoll(){ &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; $.ajax({
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; method: "POST",
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; url: "Events/All/All",
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; data: Events
-
-&nbsp; &nbsp; &nbsp; &nbsp; })
-
-&nbsp; &nbsp; &nbsp; &nbsp; .done(function( msg ) {
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //Get JSON Data
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Events = jQuery.parseJSON(msg);
-
-&nbsp; &nbsp; &nbsp; &nbsp; });
-
-&nbsp;&nbsp; &nbsp;
-
-&nbsp; &nbsp; setTimeout(EventsReadPoll,2000);
-
-});
 
 ```javascript
 // REFRESH EVENTS
@@ -282,7 +250,6 @@ $(document).ready(function EventsReadPoll() {
 });
 
 ```
-
 
 **Server Response:**
 
@@ -411,18 +378,28 @@ This functionality is usable only for Tag object.
 
 **Read Tag / Timer / User / Machine**
 
-Reading functionality is usable for following elements:&nbsp;
+Reading functionality is usable for following elements:
 
-&nbsp;
 
-Tag &nbsp; &nbsp; &nbsp; &nbsp; - Basic communication element from Fenix &nbsp; &nbsp; &nbsp; &nbsp; \<div class="Tag" id="Tag0"\>\</div\>
+Tag - Basic communication element from Fenix 
+```html
+<div class="Tag" id="Tag0"></div>
+```
 
-Timer&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - Actual Fenix Server time &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<div class="Timer"\>\</div\>
+Timer - Actual Fenix Server time 
+```html
+<div class="Timer"></div>
+```
 
-User &nbsp; &nbsp; &nbsp; &nbsp; - Current logged user in Fenix Server&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<div class="User"\>\</div\>
+User - Current logged user in Fenix Server
+```html
+<div class="User"></div\>
+```
 
-Machine &nbsp; &nbsp; - Machine name where the Fenix Server is installed&nbsp; &nbsp; \<div class="Machine"\>\</div\>
-
+Machine &nbsp; &nbsp; - Machine name where the Fenix Server is installed
+```html
+<div class="Machine"></div>
+```
 
 # Tags
 
