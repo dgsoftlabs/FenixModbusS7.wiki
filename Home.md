@@ -1,12 +1,15 @@
 # Welcome
 
-Fenix is a software that has been designed to communicate with the industry devices. Currently Fenix supports the following drivers and features:
+The Fenix is a software that has been designed to communicate with the industry devices. Currently Fenix supports the following drivers and features:
 
 * Modbus Master RTU
 * Modbus Master ASCII
 * Modbus Master TCP / IP
 * Siemens S7300/400
 * WWW Server (HTML / JSON)
+
+[Fenix Manager Documentation](FenixManager.md)
+[FenixServer Documentation](FenixServer.md)
 
 
 # History
@@ -174,48 +177,3 @@ Fenix 3.3.0
 - Update all libraries.
 - Add better color selecting in tags range.
 - Code
-
-
-
-# Fenix Version History & Files
-
-VER1
-- Fenix 1.4.0 
-- Fenix 1.4.1 
-- Fenix 1.4.2 
-- Fenix 1.4.3
-- Fenix 1.5.0
-
-VER2
-- Fenix 2.0.0
-- Fenix 2.2.0
-- Fenix 2.3.0
-- Fenix 2.4.0
-- Fenix 2.5.0
-- Fenix 2.5.1
-
-VER3
-- Fenix 2.6.0
-- Fenix 2.6.1
-- Fenix 2.6.2
-- Fenix 2.6.3
-- Fenix 2.6.4
-- Fenix 2.6.5
-- Fenix 2.6.6
-- Fenix 2.6.7
-
-VER4
-- Fenix 2.6.7
-
-VER5
-- Fenix 2.6.9
-- Fenix 3.0.0
-- Fenix 3.0.1
-
-VER6
-- Fenix 3.0.2
-- Fenix 3.0.3
-- Fenix 3.0.4
-- Fenix 3.0.5
-- Fenix 3.0.6
-- Fenix 3.0.7
