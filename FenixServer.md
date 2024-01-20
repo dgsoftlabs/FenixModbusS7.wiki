@@ -356,7 +356,7 @@ $(document).ready(function allReadPoll() {
 
 ```
 
-### HTML
+## HTML
 
 &nbsp;
 
@@ -402,7 +402,6 @@ Machine &nbsp; &nbsp; - Machine name where the Fenix Server is installed
 
 Inside **fenixlib.js** was implemented mechanism for refreshing Tags objects.
 
-
 **Request**
 
 ```javascript
@@ -430,7 +429,6 @@ $(document).ready(function TagsReadPoll() {
     setTimeout(TagsReadPoll, 2000);
 });
 ```
-
 
 **JSON Response form Fenix Server**
 
@@ -590,7 +588,6 @@ $(document).ready(function pollTable() {
 
 ```
 
-
 **Server Response:**
 
 ```json
@@ -624,11 +621,9 @@ $(document).ready(function pollTable() {
 
 # Custom Request
 
-# Custom solution
-
 If the proposition from fenix is not appropriate for you you can crate your own solution based on few simple request shown below.
 
-### Read
+## Read
 
 \[Object\] / \[Object Name\] / \[Field\]
 
@@ -646,7 +641,7 @@ $.post("Tag/Tag0/Value", function(response) {
 
 ```
 
-### Write
+## Write
 
 \[Object\] / \[Object Name\] / \[Field\] / \[Value\]
 
