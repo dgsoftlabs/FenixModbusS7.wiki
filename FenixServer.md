@@ -1,12 +1,10 @@
-# Fenix Server
-
-### Open Fenix Server
+## Start Fenix Server
 
 There are several ways to start the program. The first method is to find a shortcut on the desktop. Shortcut indicates
 
-actual version of the program **\*Fenix \***. Double-click on the shortcut then the application will start. Shortcuts looks like picture below
+actual version of the program **Fenix**. Double-click on the shortcut then the application will start. Shortcuts looks like picture below
 
-FENIX SERVER IS USED ONLY FOR PROJECT **READ ONLY** AND TEMPORARY CHANGES\!\!\! ALL CHANGES MUST BE DONE IN FENIX MANAGER\!\!\!
+FENIX SERVER IS USED ONLY FOR PROJECT **READ ONLY** AND TEMPORARY CHANGES!!! ALL CHANGES MUST BE DONE IN FENIX MANAGER\!\!\!
 
 ![Image](<lib/NewItem36.png>)
 
@@ -23,20 +21,17 @@ Other way is go directly to installation location on hard drive and double click
 
 \<System Hard Drive\>\\Program Files (x86)\\D.G\\FenixServer.exe
 
-
 When you start application you should see window below:
-
 
 ![Image](<lib/s\_MainWindow.png>)
 
+## Open Project
 
-### &#50;. Open Project
-
-Choose **\[Open\]** from menu and select creted in Fenix Manger file **\*.psf** when you finshed project will be load to window
+Choose **\[Open\]** from menu and select created in Fenix Manger file **\*.psf** when you finished project will be load to window
 
 ![Image](<lib/s\_LoadedProject.png>)
 
-## File Hierarchy
+# File Hierarchy
 
 Structure below is created during project creating.
 
@@ -69,11 +64,11 @@ We must add user ant their password for access to do this follow procedure below
 Everything you can do from Fenix Manager.
 
 
-Window **\*Connections\*** show all connection:
+Window **Connections** show all connection:
 
-&#49;. \[**Fenix Server\]** Connection between Server and WebBrowser
+[**Fenix Server\]** Connection between Server and WebBrowser
 
-&#50;. **\[pl001\]** Connection between Server and Remote Modbus Device
+**[pl001]** Connection between Server and Remote Modbus Device
 
 ![Image](<lib/s\_startComm.png>)
 
@@ -81,7 +76,7 @@ To start communication click to button start:
 
 ![Image](<lib/s\_BtStart.png>)
 
-Communication started, go to WebBroser in URL write **http://127.0.0.1** or **http://localhost** typed password and you should see screen below:
+Communication started, go to WebBrowser in URL write **http://127.0.0.1** or **http://localhost** typed password and you should see screen below:
 
 ![Image](<lib/s\_Webbrowser.png>)
 
@@ -105,54 +100,67 @@ Path is updated every time when user open project by Fenix Server or Fenix Manag
 
 **Request**
 
-&nbsp;
+```javascript
+// REFRESH CONNECTIONS
 
-//REFRESH CONNECTIONS
+$(document).ready(function ConnectionsReadPoll() {
+    $.ajax({
+        method: "POST",
+        url: "Connections/All/All",
+        data: Connections
+    })
+    .done(function(msg) {
+        // Get JSON Data
+        var obj1 = jQuery.parseJSON(msg);
+        Connections = obj1;
+    });
 
-$(document).ready(function ConnectionsReadPoll(){ &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; $.ajax({
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; method: "POST",
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; url: "Connections/All/All",
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; data: Connections
-
-&nbsp; &nbsp; &nbsp; &nbsp; })
-
-&nbsp; &nbsp; &nbsp; &nbsp; .done(function( msg ) {
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //Get JSON Data
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; var obj1 = jQuery.parseJSON(msg);
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Connections = obj1;
-
-&nbsp; &nbsp; &nbsp; &nbsp; });
-
-&nbsp;&nbsp; &nbsp;
-
-&nbsp; &nbsp; setTimeout(ConnectionsReadPoll,2000);
-
+    setTimeout(ConnectionsReadPoll, 2000);
 });
+```
 
 &nbsp;
+
+***Refresh Connections
+
+``` javascript
+$(document).ready(function ConnectionsReadPoll() {
+    $.ajax({
+        method: "POST",
+        url: "Connections/All/All",
+        data: Connections
+    })
+    .done(function(msg) {
+        // Get JSON Data
+        var obj1 = jQuery.parseJSON(msg);
+        Connections = obj1;
+    });
+
+    setTimeout(ConnectionsReadPoll, 2000);
+});
+```
 
 **Response**
 
-\[{"driverParam":{"Ip":"127.0.0.1","Port":502,"Timeout":1000,"ReplyTime":1500},"connectionName":"pl001","DriverName":"ModbusMasterTCP","isLive":true}\]
-
-&nbsp;
-
-&nbsp;
+``` json
+[
+  {
+    "driverParam": {
+      "Ip": "127.0.0.1",
+      "Port": 502,
+      "Timeout": 1000,
+      "ReplyTime": 1500
+    },
+    "connectionName": "pl001",
+    "DriverName": "ModbusMasterTCP",
+    "isLive": true
+  }
+]
+```
 
 **Example (JQuery / JavaScript usage):**
 
-&nbsp;
-
+```javascript
 Connections\["pl001"\].connectionName
 
 Connections\["pl001"\].DriverName
@@ -167,6 +175,7 @@ Connections\["pl001"\].driverParam.Timeout
 
 Connections\["pl001"\].driverParam.ReplyTime
 
+```
 
 # Graph
 
@@ -200,23 +209,30 @@ $(document).ready(function pollGraph(){
 });
 ```
 
-
 ### Response Server Response:
 
-```js
+```json
+[
+  {"label":"Tag0", "data":[[1442354471942,0.0],[1442354473518,0.0],[1442354475094,0.0],[1442354476654,0.0],[1442354478214,0.0],[1442354479774,0.0],[1442354481334,0.0],[1442354482894,0.0],[1442354484454,0.0],[1442354486014,0.0]]},
+  {"label":"Tag1", "data":[[1442354471942,0.0],[1442354473533,0.0],[1442354475094,0.0],[1442354476654,0.0],[1442354478214,0.0],[1442354479774,0.0],[1442354481334,0.0],[1442354482894,0.0],[1442354484454,0.0],[1442354486014,0.0]]},
+  {"label":"Tag2", "data":[[1442354471942,0.0],[1442354473533,0.0],[1442354475094,0.0],[1442354476654,0.0],[1442354478214,0.0],[1442354479774,0.0],[1442354481334,0.0],[1442354482894,0.0],[1442354484454,0.0],[1442354486014,0.0]]},
+  {"label":"Tag3", "data":[[1442354471942,0.0],[1442354473533,0.0],[1442354475094,0.0],[1442354476654,0.0],[1442354478214,0.0],[1442354479774,0.0],[1442354481334,0.0],[1442354482894,0.0],[1442354484454,0.0],[1442354486014,0.0]]},
+  {"label":"Tag4", "data":[[1442354471942,0.0],[1442354473533,0.0],[1442354475094,0.0],[1442354476654,0.0],[1442354478214,0.0],[1442354479774,0.0],[1442354481334,0.0],[1442354482894,0.0],[1442354484454,0.0],[1442354486014,0.0]]},
+  {"label":"Tag5", "data":[[1442354471942,0.0],[1442354473533,0.0],[1442354475094,0.0],[1442354476654,0.0],[1442354478214,0.0],[1442354479774,0.0],[1442354481334,0.0],[1442354482894,0.0],[1442354484454,0.0],[1442354486014,0.0]]},
+  {"label":"Tag6", "data":[[1442354471942,0.0],[1442354473533,0.0],[1442354475094,0.0],[1442354476654,0.0],[1442354478214,0.0],[1442354479774,0.0],[1442354481334,0.0],[1442354482894,0.0],[1442354484454,0.0],[1442354486014,0.0]]},
+  {"label":"Tag7", "data":[[1442354471942,0.0],[1442354473533,0.0],[1442354475094,0.0],[1442354476654,0.0],[1442354478214,0.0],[1442354479774,0.0],[1442354481334,0.0],[1442354482894,0.0],[1442354484454,0.0],[1442354486014,0.0]]},
+  {"label":"Tag8", "data":[[1442354471942,0.0],[1442354473533,0.0],[1442354475094,0.0],[1442354476654,0.0],[1442354478214,0.0],[1442354479774,0.0],[1442354481334,0.0],[1442354482894,0.0],[1442354484454,0.0],[1442354486014,0.0]]},
+  {"label":"Tag9", "data":[[1442354471942,0.0],[1442354473533,0.0],[1442354475094,0.0],[1442354476654,0.0],[1442354478214,0.0],[1442354479774,0.0],[1442354481334,0.0],[1442354482894,0.0],[1442354484454,0.0],[1442354486014,0.0]]}
+]
 
-\[{"label":"Tag0","data":\[\[1442354471942,0.0\],\[1442354473518,0.0\],\[1442354475094,0.0\],\[1442354476654,0.0\],\[1442354478214,0.0\],\[1442354479774,0.0\],\[1442354481334,0.0\],\[1442354482894,0.0\],\[1442354484454,0.0\],\[1442354486014,0.0\]\]},{"label":"Tag1","data":\[\[1442354471942,0.0\],\[1442354473533,0.0\],\[1442354475094,0.0\],\[1442354476654,0.0\],\[1442354478214,0.0\],\[1442354479774,0.0\],\[1442354481334,0.0\],\[1442354482894,0.0\],\[1442354484454,0.0\],\[1442354486014,0.0\]\]},{"label":"Tag2","data":\[\[1442354471942,0.0\],\[1442354473533,0.0\],\[1442354475094,0.0\],\[1442354476654,0.0\],\[1442354478214,0.0\],\[1442354479774,0.0\],\[1442354481334,0.0\],\[1442354482894,0.0\],\[1442354484454,0.0\],\[1442354486014,0.0\]\]},{"label":"Tag3","data":\[\[1442354471942,0.0\],\[1442354473533,0.0\],\[1442354475094,0.0\],\[1442354476654,0.0\],\[1442354478214,0.0\],\[1442354479774,0.0\],\[1442354481334,0.0\],\[1442354482894,0.0\],\[1442354484454,0.0\],\[1442354486014,0.0\]\]},{"label":"Tag4","data":\[\[1442354471942,0.0\],\[1442354473533,0.0\],\[1442354475094,0.0\],\[1442354476654,0.0\],\[1442354478214,0.0\],\[1442354479774,0.0\],\[1442354481334,0.0\],\[1442354482894,0.0\],\[1442354484454,0.0\],\[1442354486014,0.0\]\]},{"label":"Tag5","data":\[\[1442354471942,0.0\],\[1442354473533,0.0\],\[1442354475094,0.0\],\[1442354476654,0.0\],\[1442354478214,0.0\],\[1442354479774,0.0\],\[1442354481334,0.0\],\[1442354482894,0.0\],\[1442354484454,0.0\],\[1442354486014,0.0\]\]},{"label":"Tag6","data":\[\[1442354471942,0.0\],\[1442354473533,0.0\],\[1442354475094,0.0\],\[1442354476654,0.0\],\[1442354478214,0.0\],\[1442354479774,0.0\],\[1442354481334,0.0\],\[1442354482894,0.0\],\[1442354484454,0.0\],\[1442354486014,0.0\]\]},{"label":"Tag7","data":\[\[1442354471942,0.0\],\[1442354473533,0.0\],\[1442354475094,0.0\],\[1442354476654,0.0\],\[1442354478214,0.0\],\[1442354479774,0.0\],\[1442354481334,0.0\],\[1442354482894,0.0\],\[1442354484454,0.0\],\[1442354486014,0.0\]\]},{"label":"Tag8","data":\[\[1442354471942,0.0\],\[1442354473533,0.0\],\[1442354475094,0.0\],\[1442354476654,0.0\],\[1442354478214,0.0\],\[1442354479774,0.0\],\[1442354481334,0.0\],\[1442354482894,0.0\],\[1442354484454,0.0\],\[1442354486014,0.0\]\]},{"label":"Tag9","data":\[\[1442354471942,0.0\],\[1442354473533,0.0\],\[1442354475094,0.0\],\[1442354476654,0.0\],\[1442354478214,0.0\],\[1442354479774,0.0\],\[1442354481334,0.0\],\[1442354482894,0.0\],\[1442354484454,0.0\],\[1442354486014,0.0\]\]}\]
 ```
+
 # Events
 
 
 The code below is using to fetch data form Fenix Server relented with Events.
 
-&nbsp;
-
 **Server Request:**
-
-&nbsp;
 
 //REFRESH EVENTS
 
@@ -248,70 +264,78 @@ $(document).ready(function EventsReadPoll(){ &nbsp; &nbsp;
 
 });
 
-&nbsp;
+```javascript
+// REFRESH EVENTS
+
+$(document).ready(function EventsReadPoll() {
+    $.ajax({
+        method: "POST",
+        url: "Events/All/All",
+        data: Events
+    })
+    .done(function(msg) {
+        // Get JSON Data
+        Events = jQuery.parseJSON(msg);
+    });
+
+    setTimeout(EventsReadPoll, 2000);
+});
+
+```
+
 
 **Server Response:**
 
 &nbsp;
 
-\[{"Tm":"2015-09-04T22:27:53.1200686+02:00","Mess":"Warning: Device not respond. COILS.READ.- Timeout","frDateTime":"2015-09-04 22:27"},
+```json
+[
+  {
+    "Tm": "2015-09-04T22:27:53.1200686+02:00",
+    "Mess": "Warning: Device not respond. COILS.READ.- Timeout",
+    "frDateTime": "2015-09-04 22:27"
+  },
+  {
+    "Tm": "2015-09-04T22:27:54.6331551+02:00",
+    "Mess": "Error: ModbusMasterRTU.bWorker_DoWork :Unable to write data to the transport connection:",
+    "frDateTime": "2015-09-04 22:27"
+  },
+  {
+    "Tm": "2015-09-04T22:27:56.3812551+02:00",
+    "Mess": "Error: ModbusMasterTCP.bWorker_RunWorkerCompleted :The operation is not allowed on non-connected sockets.",
+    "frDateTime": "2015-09-04 22:27"
+  }
+]
 
-{"Tm":"2015-09-04T22:27:54.6331551+02:00","Mess":"Error: ModbusMasterRTU.bWorker\_DoWork :Unable to write data to the transport connection:","frDateTime":"2015-09-04 22:27"},
-
-{"Tm":"2015-09-04T22:27:56.3812551+02:00","Mess":"Error:ModbusMasterTCP.bWorker\_RunWorkerCompleted :The operation is not allowed on non-connected sockets.","frDateTime":"2015-09-04 22:27"}\]
-
-&nbsp;
+```
 
 **Example (JavaScript Usage):**
 
-&nbsp;
-
+```javascript
 $.each(Events, function (indx, obj) {
-
-&nbsp; &nbsp; $('div').append(indx + " " + obj.Tm + " " + obj.Mess + " " + obj.frDataTime);
-
+    $('div').append(indx + " " + obj.Tm + " " + obj.Mess + " " + obj.frDateTime);
 });
 
-&nbsp;
-
-&nbsp;
+```
 
 **Reset Alarms from Html/ JavaScript**
 
-&nbsp;
+```javascript
+// Button Events
+$(function() {
+    $('#btClrAlarms').on('click', function() {
+        $.ajax({
+            method: "POST",
+            url: "Server/Alarms/Clr/*",
+            data: { request: "empty" }
+        })
+        .done(function(msg) {
+            alert(msg);
+        });
+    });
+});
 
-//Button Events
-
-&nbsp; &nbsp; $(function(){
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; $('#btClrAlarms').on('click',function(){
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; $.ajax({
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; method: "POST",
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; url: "Server/Alarms/Clr/\*",
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; data: {reguest: "empty"}
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; })
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .done(function( msg ) {
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; alert(msg);
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; });
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; });
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;
-
-&nbsp; &nbsp; });
-
+```
 
 # Single Write / Read Request
 
@@ -319,107 +343,71 @@ $.each(Events, function (indx, obj) {
 
 Fenix use logic behind created in JQuery to get/send data from/to server. This chapter described single request (one request for single object). Code1 is invoked during first page loading and is responsible to find all \<input class="Tag" id="???"\> and make relation with "Tag". This code attach event handler for ENTER button. Simply is used for writing tag value. Code2 is responsible for reading objects and is invoked cyclically. Time depend on value type in function setTimeout&nbsp; in \[ms\].
 
-&nbsp;
+**Code 1**
 
-&nbsp;
+```javascipt
+// ATTACHED EVENT
+function attachEventy() {
+    $(".Tag").on("keypress", function (e) {
 
-**Code1**
+        // Enter button
+        if (e.which == 13) {
+            // Connect to field -> Tag/TagName/Param/Value : Optional
+            var req = "Tag/" + $(e.target).attr("id") + "/Value/" + $(e.target).val();
 
-//ATTACHED EVENT
+            // Feedback from server
+            $.post(req, function (data) {
+                alert("DATA CHANGED!");
+            });
 
-function attachEventy(){&nbsp;
-
-&nbsp;
-
-&nbsp; &nbsp; $(".Tag").on("keypress",function(e){&nbsp;
-
-&nbsp;&nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; //Enter button
-
-&nbsp; &nbsp; &nbsp; &nbsp; if (e.which == 13) {
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //Connect to field -\> Tag/TagName/Param/Value : Optional
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; var req = "Tag/" + $(e.target).attr("id") + "/Value/" + $(e.target).val();
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //Feedback from server
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; $.post(req,function(data){
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; alert("DATA CHANGED \!");
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; });
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; return false; &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; }&nbsp; &nbsp;
-
-&nbsp; &nbsp; }); &nbsp; &nbsp;
-
+            return false;
+        }
+    });
 };
 
-&nbsp;
+```
 
 **Code2**
 
-&nbsp;
+```javascript
+// SEARCHING FOR / TIMER / USER / MACHINE / TAG
+$(document).ready(function allReadPoll() {
+    
+    // Every timer handling
+    $('div.Timer, div.User, div.Tag, div.Machine').each(function(index) {
+        
+        // Request
+        var req = $(this).attr('class') + "/" + $(this).attr('id') + "/Value";
+        var id = $(this).attr('id');
+        
+        // Request to server
+        $.post(req, function(data) {
+            // Server response
+            $('div#' + id).html(data);
+        });
+    });
 
-//SEARCHING FOR / TIMER / USER / MACHINE / TAG
-
-$(document).ready(function allReadPoll(){
-
-&nbsp;&nbsp; &nbsp;
-
-&nbsp; &nbsp; //Every timers handling
-
-&nbsp; &nbsp; $('div.Timer, div.User, div.Tag, div.Machine').each(function( index ) {
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; //request
-
-&nbsp; &nbsp; &nbsp; &nbsp; var req = $(this).attr('class')+"/" + $(this).attr('id') + "/Value";
-
-&nbsp; &nbsp; &nbsp; &nbsp; var id = $(this).attr('id');
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; //request to server
-
-&nbsp; &nbsp; &nbsp; &nbsp; $.post(req,function(data){
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //server response
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; $('div#'+id).html(data);
-
-&nbsp; &nbsp; &nbsp; &nbsp; });
-
-&nbsp; &nbsp; });
-
-&nbsp;&nbsp; &nbsp;
-
-&nbsp; &nbsp; setTimeout(allReadPoll,1000);
-
+    setTimeout(allReadPoll, 1000);
 });
 
-&nbsp;
+```
 
 ### HTML
 
 &nbsp;
 
-**Write&nbsp; Tag**
+**Write Tag**
 
 In HTML you are able to create code which will be responsible to write Tag value. To do this you must use following code in HTML:
 
-\<input type="text" class="Tag" id="Tag0" / \>. "Tag0" this the tag name in Fenix and must be unique. In HTML will appear input element and when you write data and push enter data will be send to server.
+```html
+<input type="text" class="Tag" id="Tag0" />. 
+```
+
+"Tag0" this the tag name in Fenix and must be unique. In HTML will appear input element and when you write data and push enter data will be send to server.
 
 This functionality is usable only for Tag object.
 
-&nbsp;
-
-&nbsp;
 
 **Read Tag / Timer / User / Machine**
 
@@ -436,72 +424,61 @@ User &nbsp; &nbsp; &nbsp; &nbsp; - Current logged user in Fenix Server&nbsp; &nb
 Machine &nbsp; &nbsp; - Machine name where the Fenix Server is installed&nbsp; &nbsp; \<div class="Machine"\>\</div\>
 
 
-
 # Tags
 
 Inside **fenixlib.js** was implemented mechanism for refreshing Tags objects.
 
-&nbsp;
 
 **Request**
 
-&nbsp;
+```javascript
+// REFRESH TAGS
+$(document).ready(function TagsReadPoll() {
+    $.ajax({
+        method: "POST",
+        url: "Tags/All/All",
+        data: { request: "empty" }
+    })
+    .done(function(msg) {
+        // Get JSON Data
+        var obj1 = jQuery.parseJSON(msg);
 
-//REFRESH TAGS
+        // Initialize or reset the Tags object
+        Tags = {};
 
-$(document).ready(function TagsReadPoll(){ &nbsp; &nbsp;
+        // Iterate through JSON table elements
+        $.each(obj1, function(idx, obj) {
+            // Connect element properties to "TAGS"
+            Tags[obj.tagName] = obj;
+        });
+    });
 
-&nbsp; &nbsp; &nbsp; &nbsp; $.ajax({
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; method: "POST",
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; url: "Tags/All/All",
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; data: {reguest: "empty"}
-
-&nbsp; &nbsp; &nbsp; &nbsp; })
-
-&nbsp; &nbsp; &nbsp; &nbsp; .done(function( msg ) {
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //Get JSON Data
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; var obj1 = jQuery.parseJSON(msg);
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //JSON table element iteration
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Tags = {};
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; $.each(obj1, function(idx, obj) {
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //element prop. connection to "TAGS"
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Tags\[obj.tagName\] = obj
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; });
-
-&nbsp; &nbsp; &nbsp; &nbsp; });
-
-&nbsp;&nbsp; &nbsp;
-
-&nbsp; &nbsp; setTimeout(TagsReadPoll,2000);
-
+    setTimeout(TagsReadPoll, 2000);
 });
+```
 
-&nbsp;
 
 **JSON Response form Fenix Server**
 
-\[{"tagName":"Tag0","areaData":"Coils","startData":0,"deviceAdress":1,"scAdres":0,"value":true,"formattedValue":"True","typeData":"BIT","description":""},{"tagName":"Tag1","areaData":"Coils","startData":1,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag2","areaData":"Coils","startData":2,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag3","areaData":"Coils","startData":3,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag4","areaData":"Coils","startData":4,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag5","areaData":"Coils","startData":5,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag6","areaData":"Coils","startData":6,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag7","areaData":"Coils","startData":7,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag8","areaData":"Coils","startData":8,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag9","areaData":"Coils","startData":9,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""}\]
+```json
+[
+  {
+    "tagName": "Tag0",
+    "areaData": "Coils",
+    "startData": 0,
+    "deviceAdress": 1,
+    "scAdres": 0,
+    "value": true,
+    "formattedValue": "True",
+    "typeData": "BIT",
+    "description": ""
+  },
+  // ... (similar objects for Tag1 to Tag9)
+]
 
-&nbsp;
+```
 
 **Example (JavaScript Usage):**
-
-&nbsp;
 
 Tags\["Tag0"\].tagName
 
@@ -521,237 +498,155 @@ Tags\["Tag0"\].typeData
 
 Tags\["Tag0"\].description
 
-
-
-
 # Table
 
 Functionality is responsible to pool data from server for Table. Function is invoke cyclically every 1000 ms.
 
-&nbsp;
-
-//SEARCHNING FOR TABLE
-
-$(document).ready(function pollTable(){
-
-&nbsp;
-
-&nbsp; &nbsp; $('div.Table').each(function(index,obj){
-
-&nbsp;&nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; //Wait to refresh Tags
-
-&nbsp; &nbsp; &nbsp; &nbsp; if ($.isEmptyObject(Tags))
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; return;
-
-&nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; //all inputs
-
-&nbsp; &nbsp; &nbsp; &nbsp; var inputs = {};&nbsp;
-
-&nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; //logic for detect tags changes&nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; var TagsNamesAct="";
-
-&nbsp; &nbsp; &nbsp; &nbsp; $.each(Tags,function(names){
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; TagsNamesAct = TagsNamesAct + names;
-
-&nbsp; &nbsp; &nbsp; &nbsp; });
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; //Change Configuration
-
-&nbsp; &nbsp; &nbsp; &nbsp; if(TagsNamesAct \!= TagsNamesPrev \|\| $('td input').length == 0)
-
-&nbsp; &nbsp; &nbsp; &nbsp; {
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //clean div
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; $(obj).html("");
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //create new inputs of not exist
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; $.each(Tags,function(indx, obj){
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; inputs\[indx\] = "\<input type='text' class='Tag' id='"+indx+"'/\>";
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; });
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //Add Table
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; $(obj).append("\<table\>\<thead\>\</thead\>\<tbody\>\</tbody\>\</table\>");
-
-&nbsp;&nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //Go trought Tags
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; var table = $(obj).children('table');
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; var thead = table.children('thead');
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //Add Th
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; thead.append('\<th\> Name &nbsp; &nbsp; &nbsp; &nbsp; \</th\>')
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .append('\<th\> Device Adress\</th\>')
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .append('\<th\> Start&nbsp; &nbsp; &nbsp; &nbsp; \</th\>')
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .append('\<th\> Bit/Byte &nbsp; &nbsp; \</th\>')
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .append('\<th\> Data Type&nbsp; &nbsp; \</th\>')
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .append('\<th\> Area Data&nbsp; &nbsp; \</th\>')
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .append('\<th\> Value&nbsp; &nbsp; &nbsp; &nbsp; \</th\>')
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .append('\<th\> Description&nbsp; \</th\>')
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .append('\<th\> Set Value&nbsp; &nbsp; \</th\>');
-
-&nbsp;&nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //Tags iternation
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; var tbody = table.children('tbody');
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; $.each(Tags,function(indx, obj){
-
-&nbsp;&nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //add row before
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; tbody.append("\<tr\>\</tr\>")
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; var td = tbody.children("tr:last-child");
-
-&nbsp;&nbsp; &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //add columens
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; td.append("\<td\>" +indx+ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; "\</td\>")
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .append("\<td\>" +obj.deviceAdress+ &nbsp; "\</td\>")
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .append("\<td\>" +obj.startData+&nbsp; &nbsp; &nbsp; "\</td\>")
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .append("\<td\>" +obj.scAdres+&nbsp; &nbsp; &nbsp; &nbsp; "\</td\>")
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .append("\<td\>" +obj.typeData+ &nbsp; &nbsp; &nbsp; "\</td\>")
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .append("\<td\>" +obj.areaData+ &nbsp; &nbsp; &nbsp; "\</td\>")
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .append("\<td\>" +obj.formattedValue+ "\</td\>")
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .append("\<td\>" +obj.description+&nbsp; &nbsp; "\</td\>")
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .append("\<td\>" +inputs\[indx\]+ &nbsp; &nbsp; &nbsp; "\</td\>");
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; });
-
-&nbsp;&nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //searching for "undefined"
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; $(trs).children('td:contains(undefined)').text("n/a");
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //attach Events
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; attachEventy();
-
-&nbsp; &nbsp; &nbsp; &nbsp; }
-
-&nbsp; &nbsp; &nbsp; &nbsp; else
-
-&nbsp; &nbsp; &nbsp; &nbsp; {
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //Get Table
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; var table = $(obj).children('table');
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; var tbody = table.children('tbody');
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; var trs = tbody.children('tr');
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; var tds = trs.children('td');
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //pobranie tylko ts
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; var sel = tds.not(':has(input)');
-
-&nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //iteration
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; var jump=0;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; $.each(Tags,function(ine,obb){
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; sel.eq(jump).html(String(Tags\[ine\].tagName));
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; sel.eq(jump+1).html(String(Tags\[ine\].deviceAdress));
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; sel.eq(jump+2).html(String(Tags\[ine\].startData));
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; sel.eq(jump+3).html(String(Tags\[ine\].scAdres));
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; sel.eq(jump+4).html(String(Tags\[ine\].typeData));
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; sel.eq(jump+5).html(String(Tags\[ine\].areaData));
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; sel.eq(jump+6).html(String(Tags\[ine\].formattedValue));
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; sel.eq(jump+7).html(String(Tags\[ine\].description));
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; jump = jump + 8;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; })
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; //searching for "undefined"
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; $(trs).children('td:contains(undefined)').text("n/a");
-
-&nbsp; &nbsp; &nbsp; &nbsp; }
-
-&nbsp;
-
-&nbsp; &nbsp; &nbsp; &nbsp; //refresh name
-
-&nbsp; &nbsp; &nbsp; &nbsp; TagsNamesPrev = TagsNamesAct;
-
-&nbsp; &nbsp; });
-
-&nbsp; &nbsp; setTimeout(pollTable,1000);
-
+```javascript
+// SEARCHING FOR TABLE
+
+$(document).ready(function pollTable() {
+
+    // Iterate through each div with class "Table"
+    $('div.Table').each(function(index, obj) {
+
+        // Wait for the Tags to be refreshed
+        if ($.isEmptyObject(Tags))
+            return;
+
+        // Object to store input elements
+        var inputs = {};
+
+        // Logic to detect changes in tags
+        var TagsNamesAct = "";
+        $.each(Tags, function(names) {
+            TagsNamesAct = TagsNamesAct + names;
+        });
+
+        // Change Configuration if tags have changed or the table is not created
+        if (TagsNamesAct != TagsNamesPrev || $('td input').length == 0) {
+
+            // Clear the div content
+            $(obj).html("");
+
+            // Create new inputs if they don't exist
+            $.each(Tags, function(indx, obj) {
+                inputs[indx] = "<input type='text' class='Tag' id='" + indx + "'/>";
+            });
+
+            // Add Table structure
+            $(obj).append("<table><thead></thead><tbody></tbody></table>");
+
+            // Traverse Tags
+            var table = $(obj).children('table');
+            var thead = table.children('thead');
+            thead.append('<th> Name &nbsp; &nbsp; &nbsp; &nbsp; </th>')
+                .append('<th> Device Address</th>')
+                .append('<th> Start&nbsp; &nbsp; &nbsp; &nbsp; </th>')
+                .append('<th> Bit/Byte &nbsp; &nbsp; </th>')
+                .append('<th> Data Type&nbsp; &nbsp; </th>')
+                .append('<th> Area Data&nbsp; &nbsp; </th>')
+                .append('<th> Value&nbsp; &nbsp; &nbsp; &nbsp; </th>')
+                .append('<th> Description&nbsp; </th>')
+                .append('<th> Set Value&nbsp; &nbsp; </th>');
+
+            var tbody = table.children('tbody');
+
+            // Iterate through Tags
+            $.each(Tags, function(indx, obj) {
+
+                // Add row
+                tbody.append("<tr></tr>");
+                var td = tbody.children("tr:last-child");
+
+                // Add columns
+                td.append("<td>" + indx + " </td>")
+                    .append("<td>" + obj.deviceAdress + "</td>")
+                    .append("<td>" + obj.startData + " </td>")
+                    .append("<td>" + obj.scAdres + "</td>")
+                    .append("<td>" + obj.typeData + " </td>")
+                    .append("<td>" + obj.areaData + " </td>")
+                    .append("<td>" + obj.formattedValue + "</td>")
+                    .append("<td>" + obj.description + " </td>")
+                    .append("<td>" + inputs[indx] + " </td>");
+            });
+
+            // Replace "undefined" with "n/a"
+            $(trs).children('td:contains(undefined)').text("n/a");
+
+            // Attach Events
+            attachEventy();
+        } else {
+
+            // Get existing Table
+            var table = $(obj).children('table');
+            var tbody = table.children('tbody');
+            var trs = tbody.children('tr');
+            var tds = trs.children('td');
+
+            // Get cells without input elements
+            var sel = tds.not(':has(input)');
+
+            // Iterate through Tags
+            var jump = 0;
+            $.each(Tags, function(ine, obb) {
+                sel.eq(jump).html(String(Tags[ine].tagName));
+                sel.eq(jump + 1).html(String(Tags[ine].deviceAdress));
+                sel.eq(jump + 2).html(String(Tags[ine].startData));
+                sel.eq(jump + 3).html(String(Tags[ine].scAdres));
+                sel.eq(jump + 4).html(String(Tags[ine].typeData));
+                sel.eq(jump + 5).html(String(Tags[ine].areaData));
+                sel.eq(jump + 6).html(String(Tags[ine].formattedValue));
+                sel.eq(jump + 7).html(String(Tags[ine].description));
+
+                jump = jump + 8;
+            });
+
+            // Replace "undefined" with "n/a"
+            $(trs).children('td:contains(undefined)').text("n/a");
+        }
+
+        // Refresh name
+        TagsNamesPrev = TagsNamesAct;
+    });
+
+    // Set timeout for polling
+    setTimeout(pollTable, 1000);
 });
 
-&nbsp;
+```
+
 
 **Server Response:**
 
-\[{"tagName":"Tag0","areaData":"Coils","startData":0,"deviceAdress":1,"scAdres":0,"value":true,"formattedValue":"True","typeData":"BIT","description":""},{"tagName":"Tag1","areaData":"Coils","startData":1,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag2","areaData":"Coils","startData":2,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag3","areaData":"Coils","startData":3,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag4","areaData":"Coils","startData":4,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag5","areaData":"Coils","startData":5,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag6","areaData":"Coils","startData":6,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag7","areaData":"Coils","startData":7,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag8","areaData":"Coils","startData":8,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""},{"tagName":"Tag9","areaData":"Coils","startData":9,"deviceAdress":1,"scAdres":0,"value":false,"formattedValue":"False","typeData":"BIT","description":""}\]
+```json
+[
+  {
+    "tagName": "Tag0",
+    "areaData": "Coils",
+    "startData": 0,
+    "deviceAdress": 1,
+    "scAdres": 0,
+    "value": true,
+    "formattedValue": "True",
+    "typeData": "BIT",
+    "description": ""
+  },
+  {
+    "tagName": "Tag1",
+    "areaData": "Coils",
+    "startData": 1,
+    "deviceAdress": 1,
+    "scAdres": 0,
+    "value": false,
+    "formattedValue": "False",
+    "typeData": "BIT",
+    "description": ""
+  },
+  // ... (similar objects for Tag2, Tag3, and so on)
+]
 
+```
 
 # Custom Request
 
@@ -763,45 +658,38 @@ If the proposition from fenix is not appropriate for you you can crate your own 
 
 \[Object\] / \[Object Name\] / \[Field\]
 
-&nbsp;
 
 Example:
 
 Tag/Tag0/Value
 
-&nbsp;
-
-//Read request to Fenix Server
-
-$.post("Tag/Tag0/Value", function (response) {
-
-&nbsp; &nbsp; //Response contain data from Fenix Server&nbsp;
-
-&nbsp; &nbsp; Alert(response);
-
+```javascript
+// Read request to Fenix Server
+$.post("Tag/Tag0/Value", function(response) {
+  // Response contains data from Fenix Server
+  alert(response);
 });
+
+```
 
 ### Write
 
 \[Object\] / \[Object Name\] / \[Field\] / \[Value\]
 
-&nbsp;
-
 Example:
 
 Tag/Tag0/Value/20
-
-&nbsp;
-
-//Write request to Fenix Server
-
-$.post("Tag/Tag0/Value/20", function (response) {
-
-&nbsp; &nbsp; //Response contain data from Fenix Server
-
+```javascript
+// Write request to Fenix Server
+$.post("Tag/Tag0/Value/20", function(response) {
+  // Success callback - Response contains data from Fenix Server
+  console.log("Write request successful:", response);
+}).fail(function(error) {
+  // Error callback - Handle errors, if any
+  console.error("Error in write request:", error);
 });
 
-&nbsp;
+```
 
 **Allowed operation**
 
