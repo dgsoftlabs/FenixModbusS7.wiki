@@ -1,8 +1,8 @@
-## TableView
+# TableView
 
 The dedicated editor has been crafted to present tags in a tabular format, providing users with a comprehensive interface for managing and interacting with tags in their project. This powerful tool not only enhances the visualization of tags but also facilitates real-time adjustments and observations.
 
-### Key Features:
+## Key Features:
 
 1. **Table Display:**
    - The editor organizes tags in a structured table format for easy accessibility and clear presentation.
