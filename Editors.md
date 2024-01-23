@@ -141,3 +141,61 @@ This setting show you how you can get ASCII code from remote device using format
 
 ![Image](<lib/NewItem7.png>)
 
+# Chart View
+
+# Shortcuts
+
+### Pan
+- Right mouse button
+- Alt + Left mouse button
+- Up/Down/Left/Right arrow key
+- Ctrl + Arrow key for fine pan
+
+### Pan-Zoom
+- Touch (details not specified)
+
+### Zoom
+- Mouse wheel
+- Ctrl + Mouse wheel for fine zoom
+
+### Zoom In
+- Mouse extra button 1
+- 'Add', 'PageUp', Ctrl + 'Add'/'PageUp' for fine
+
+### Zoom Out
+- Mouse extra button 2
+- 'Subtract', 'PageDown', Ctrl + 'Subtract'/'PageDown' for fine
+
+### Zoom by Rectangle
+- Ctrl + Right mouse button
+- Middle mouse button
+- Ctrl + Alt + Left mouse button
+
+### Reset
+- Ctrl + Right mouse button double-click
+- Middle mouse button double-click
+- Ctrl + Alt + Left mouse button double-click
+
+### Reset Axes
+- A, Home
+- Shake-Gesture (assumed on a mobile device)
+
+### Copy Bitmap
+- Ctrl + C
+
+### Copy Code
+- Ctrl + Alt + C
+
+### Copy Properties
+- Ctrl + Alt + R
+
+### Tracker
+- Left mouse button
+- Shift + Left mouse button for points-only tracker
+- Ctrl + Left mouse button for free tracker (displays mouse coordinates)
+- Touch-Down (while touching)
+
+*You can zoom/pan/reset a single axis by positioning the mouse cursor over the axis before starting the zoom/pan.*
+
+Note: There may be a distinction between "ZoomInAt" and "ZoomIn," likely referring to the position of the mouse cursor.
+
