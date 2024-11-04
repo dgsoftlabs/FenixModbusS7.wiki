@@ -15,7 +15,7 @@ Currently Fenix supports the following drivers and features:
 **[FenixServer Documentation](https://github.com/DanielSan1000/Fenix-Modbus/wiki/FenixServer)**<br>
 **[Editors Documentation](https://github.com/DanielSan1000/Fenix-Modbus/wiki/FenixServer)**
 
-**[Author](https://dgsoftlabs.com/)**
+**[DGSoft Author Site](https://dgsoftlabs.com/)**
 
 # History
 
