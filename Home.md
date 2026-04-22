@@ -16,8 +16,24 @@ Currently Fenix supports the following drivers and features:
 **[Editors Documentation](https://github.com/DanielSan1000/Fenix-Modbus/wiki/FenixServer)**
 
 **[DGSoft Author Site](https://dgsoftlabs.com/)**
+**[Release Notes](https://github.com/DanielSan1000/Fenix-Modbus/wiki/Release-Notes)**
 
 # History
+
+Fenix 3.4.0 *(April 22, 2026)*
+- Migration to .NET 10.
+- New Database Table View (DBTableView) with snapshot saving and pivoted DataGrid.
+- Centralized UI theming (implicit WPF styles, Default.xaml).
+- Code editor and script management refactoring.
+- Property grid refactoring — improved access control and appearance.
+- Removed WebServer node and HTTP/web resources.
+- New installation project with FenixWPF.exe as main executable.
+- Updated CI/CD pipeline with automatic installer build and release.
+- Only .pse project format supported (deprecated .psx/.psf removed).
+
+Fenix 3.3.4 *(March 15, 2025)*
+- Stability and compatibility improvements.
+- Minor bug fixes and UI adjustments.
 
 Fenix 3.3.2
 - Theme change (new icons)
