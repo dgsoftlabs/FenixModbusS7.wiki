@@ -7,13 +7,11 @@ Currently Fenix supports the following drivers and features:
 * Modbus Master ASCII
 * Modbus Master TCP/IP
 * Siemens S7300/400
-* WWW Server (HTML/JSON)
 
 # Links
 
-**[FenixManager Documentation](https://github.com/DanielSan1000/Fenix-Modbus/wiki/FenixManager)**<br>
-**[FenixServer Documentation](https://github.com/DanielSan1000/Fenix-Modbus/wiki/FenixServer)**<br>
-**[Editors Documentation](https://github.com/DanielSan1000/Fenix-Modbus/wiki/FenixServer)**
+**[FenixModbusS7 Documentation](https://github.com/DanielSan1000/Fenix-Modbus/wiki/FenixModbusS7)**<br>
+**[Editors Documentation](https://github.com/DanielSan1000/Fenix-Modbus/wiki/Editors)**
 
 **[DGSoft Author Site](https://dgsoftlabs.com/)**
 **[Release Notes](https://github.com/DanielSan1000/Fenix-Modbus/wiki/Release-Notes)**

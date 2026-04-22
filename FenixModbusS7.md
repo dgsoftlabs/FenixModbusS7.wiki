@@ -1,5 +1,5 @@
 
-## Open Fenix Manager
+## Open FenixModbusS7
 
 There are several ways to start the program. The first method is to find a shortcut on the desktop. Shortcut indicates actual version of the program Fenix. Application will start after the double-click on the shortcut . Shortcuts looks like picture below
 
