@@ -29,9 +29,9 @@
 
 | Section | Content |
 |---------|---------|
-| **[FenixModbusS7 — User Guide](FenixModbusS7.md)** | Complete walkthrough: setup, connections, tags, scripting, data visualization, editors, keyboard shortcuts, troubleshooting |
-| **[FenixServerS7 — User Guide](FenixServerS7.md)** | Server setup, startup modes, monitoring connections, events log, API access |
-| **[FenixServer Web — User Guide](FenixServerWeb.md)** | Standalone console mode, embedded mode, full API reference, code examples (cURL, Python, JavaScript) |
+| **[FenixModbusS7 — User Guide](https://github.com/dgsoftlabs/FenixModbusS7/wiki/FenixModbusS7)** | Complete walkthrough: setup, connections, tags, scripting, data visualization, editors, keyboard shortcuts, troubleshooting |
+| **[FenixServerS7 — User Guide](https://github.com/dgsoftlabs/FenixModbusS7/wiki/FenixServerS7)** | Server setup, startup modes, monitoring connections, events log, API access |
+| **[FenixServer Web — User Guide](https://github.com/dgsoftlabs/FenixModbusS7/wiki/FenixServerWeb)** | Standalone console mode, embedded mode, full API reference, code examples (cURL, Python, JavaScript) |
 
 ---
 
