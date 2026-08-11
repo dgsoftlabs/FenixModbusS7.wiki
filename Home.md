@@ -1,6 +1,6 @@
-# FenixModbusS7 — Documentation
+# Fenix — Documentation
 
-**FenixModbusS7** is an industrial communication platform for monitoring and controlling devices over Modbus and Siemens S7 protocols. It lets you read data from PLCs, sensors and actuators, visualize it in real time, log it to a database, and expose it via a REST API.
+**Fenix** is an industrial communication platform for monitoring and controlling devices over Modbus and Siemens S7 protocols. It lets you read data from PLCs, sensors and actuators, visualize it in real time, log it to a database, and expose it via a REST API.
 
 ---
 
@@ -19,9 +19,9 @@
 
 | Application | What It Does |
 |-------------|-------------|
-| **FenixModbusS7** | Desktop app — create projects, configure devices, watch live data, write scripts |
-| **FenixServerS7** | Server app — runs in the background, hosts the REST API, ideal for gateways |
-| **FenixServer Web** | REST API + standalone console host — HTTP access to all device data. Can run headless. |
+| **Fenix** | Desktop app — create projects, configure devices, watch live data, write scripts |
+| **FenixServer** | Server app — runs in the background, hosts the REST API, ideal for gateways |
+| **FenixServer.Api** | REST API + standalone console host — HTTP access to all device data. Can run headless. |
 
 ---
 
@@ -29,9 +29,9 @@
 
 | Section | Content |
 |---------|---------|
-| **[FenixModbusS7 — User Guide](https://github.com/dgsoftlabs/FenixModbusS7/wiki/FenixModbusS7)** | Complete walkthrough: setup, connections, tags, scripting, data visualization, editors, keyboard shortcuts, troubleshooting |
-| **[FenixServerS7 — User Guide](https://github.com/dgsoftlabs/FenixModbusS7/wiki/FenixServerS7)** | Server setup, startup modes, monitoring connections, events log, API access |
-| **[FenixServer Web — User Guide](https://github.com/dgsoftlabs/FenixModbusS7/wiki/FenixServerWeb)** | Standalone console mode, embedded mode, full API reference, code examples (cURL, Python, JavaScript) |
+| **[Fenix — User Guide](https://github.com/dgsoftlabs/Fenix/wiki/Fenix)** | Complete walkthrough: setup, connections, tags, scripting, data visualization, editors, keyboard shortcuts, troubleshooting |
+| **[FenixServer — User Guide](https://github.com/dgsoftlabs/Fenix/wiki/FenixServer)** | Server setup, startup modes, monitoring connections, events log, API access |
+| **[FenixServer.Api — User Guide](https://github.com/dgsoftlabs/Fenix/wiki/FenixServerApi)** | Standalone console mode, embedded mode, full API reference, code examples (cURL, Python, JavaScript) |
 
 ---
 

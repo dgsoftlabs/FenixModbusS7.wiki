@@ -1,21 +1,21 @@
-# FenixServerS7 — User Guide
+# FenixServer — User Guide
 
-**FenixServerS7** is the server edition of Fenix. It runs in the background, communicates with your industrial devices, and exposes all data through a built-in REST API. Use it as a gateway between your PLCs and any HTTP-based system — web dashboards, mobile apps, cloud services, or SCADA software.
+**FenixServer** is the server edition of Fenix. It runs in the background, communicates with your industrial devices, and exposes all data through a built-in REST API. Use it as a gateway between your PLCs and any HTTP-based system — web dashboards, mobile apps, cloud services, or SCADA software.
 
 ---
 
 ## 1. Starting the Server
 
-FenixServerS7 can run in three modes:
+FenixServer can run in three modes:
 
 ### Manual Mode (default)
 
-Double-click `FenixServerS7.exe`. The window opens and waits — you load a project and control everything manually.
+Double-click `FenixServer.exe`. The window opens and waits — you load a project and control everything manually.
 
 ### Auto-Run Mode
 
 ```
-FenixServerS7.exe -r
+FenixServer.exe -r
 ```
 
 Loads the last project automatically and starts all drivers without any user interaction. Perfect for unattended servers that need to resume after a reboot.
@@ -23,7 +23,7 @@ Loads the last project automatically and starts all drivers without any user int
 ### Simulation Mode
 
 ```
-FenixServerS7.exe -s
+FenixServer.exe -s
 ```
 
 Runs without hardware. All drivers pretend to work — great for testing your REST API client or web dashboard before deploying to production.
@@ -47,17 +47,17 @@ Runs without hardware. All drivers pretend to work — great for testing your RE
 └─────────────────────────────────────────────────────────────┘
 ```
 
-![FenixServerS7 main window](lib/fenix-server-overview.png)
+![FenixServer main window](lib/fenix-server-overview.png)
 
 ---
 
 ## 3. Loading a Project
 
 1. Click **Open Project**.
-2. Choose a `.pse` file (created in FenixModbusS7).
+2. Choose a `.pse` file (created in Fenix).
 3. All connections from the project appear in the Connections grid.
 
-> Projects are configured in **FenixModbusS7** — see the [FenixModbusS7 User Guide](FenixModbusS7.md).
+> Projects are configured in **Fenix** — see the [Fenix User Guide](Fenix.md).
 
 ---
 
@@ -112,7 +112,7 @@ http://localhost:80/api/tags
 http://localhost:80/health
 ```
 
-For a complete walkthrough with code examples, see **[FenixServer Web — User Guide](FenixServerWeb.md)**.
+For a complete walkthrough with code examples, see **[FenixServer.Api — User Guide](FenixServerApi.md)**.
 
 ---
 
@@ -146,9 +146,9 @@ For auto-run mode (`-r`), use **Windows Task Scheduler** to restart the app auto
 
 ## How It Works (Briefly)
 
-Under the hood, FenixServerS7 does three things simultaneously:
+Under the hood, FenixServer does three things simultaneously:
 
-1. **Drivers** — the same Modbus and S7 communication engines from FenixModbusS7 run in the background, polling your devices.
+1. **Drivers** — the same Modbus and S7 communication engines from Fenix run in the background, polling your devices.
 2. **Web Host** — an ASP.NET Core server is embedded directly in the application, no IIS required. It listens on port 80 (configurable) and serves both the REST API and static dashboard files.
 3. **UI** — the WPF window gives you visibility into what's happening: connection status, sent/received counters, and an event log.
 

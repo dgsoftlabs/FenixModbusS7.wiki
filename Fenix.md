@@ -1,6 +1,6 @@
-# FenixModbusS7 — User Guide
+# Fenix — User Guide
 
-This guide walks you through everything you can do with **FenixModbusS7**: from your first project to advanced scripting and data visualization.
+This guide walks you through everything you can do with **Fenix**: from your first project to advanced scripting and data visualization.
 
 ---
 
@@ -8,11 +8,11 @@ This guide walks you through everything you can do with **FenixModbusS7**: from 
 
 ### Launching the Application
 
-You can start FenixModbusS7 from:
+You can start Fenix from:
 
-- **Desktop** — double-click the `FenixModbusS7` shortcut.
-- **Start Menu** — *Start → FenixModbusS7*.
-- **Installation folder** — run `FenixWPF.exe` directly (typically in `C:\Program Files (x86)\DGSoftLabs\FenixModbusS7\`).
+- **Desktop** — double-click the `Fenix` shortcut.
+- **Start Menu** — *Start → Fenix*.
+- **Installation folder** — run `Fenix.exe` directly (typically in `C:\Program Files (x86)\DGSoftLabs\Fenix\`).
 
 > The application needs **Administrator rights** — a UAC prompt will appear on launch. This is required for serial port and network access.
 
@@ -103,8 +103,8 @@ A **Connection** is the link between Fenix and a physical device (PLC, sensor, e
 1. In **Solution Explorer**, right-click your project → **Add Connection**.
 2. Configure:
    - **Driver Name** — choose the protocol.
-   - **Connaction Name** — e.g. "PLC_Line1".
-   - **Releted params** — Parameters releted with selected parameters.
+   - **Connection Name** — e.g. "PLC_Line1".
+   - **Related params** — Parameters related with selected parameters.
    .
 3. Click **Save**.
 
@@ -252,7 +252,7 @@ public class Script : ScriptModel
 
 ## 8. Editors & Data Visualization
 
-FenixModbusS7 has five editors, each opened by right-clicking a node in the Solution Explorer:
+Fenix has five editors, each opened by right-clicking a node in the Solution Explorer:
 
 | Editor | What It Does | Data Source |
 |--------|-------------|-------------|

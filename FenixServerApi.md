@@ -1,30 +1,30 @@
-# FenixServer Web — User Guide
+# FenixServer.Api — User Guide
 
-**FenixServer Web** works in two ways:
+**FenixServer.Api** works in two ways:
 
-1. **Embedded** — hosted inside **FenixServerS7**, starts and stops with the server window.
-2. **Standalone console** — runs independently as `FenixServer.Web.exe`, no GUI needed.
+1. **Embedded** — hosted inside **FenixServer**, starts and stops with the server window.
+2. **Standalone console** — runs independently as `FenixServer.Api.exe`, no GUI needed.
 
 ---
 
 ## Standalone Console Mode
 
-Run FenixServer Web directly from the command line. Ideal for headless servers, Docker, or Windows Service wrappers.
+Run FenixServer.Api directly from the command line. Ideal for headless servers, Docker, or Windows Service wrappers.
 
 ### Starting
 
 ```
-FenixServer.Web.exe
+FenixServer.Api.exe
 ```
 Loads the last project from the Windows Registry and starts everything automatically.
 
 ```
-FenixServer.Web.exe demo.pse
+FenixServer.Api.exe demo.pse
 ```
 Loads a specific project file.
 
 ```
-FenixServer.Web.exe .\projects\line1.pse
+FenixServer.Api.exe .\projects\line1.pse
 ```
 Full path to a project file.
 
@@ -61,17 +61,17 @@ The port comes from the project's WebServer prefix setting. If not set, defaults
 
 ---
 
-## Embedded Mode (via FenixServerS7)
+## Embedded Mode (via FenixServer)
 
-When FenixServerS7 starts with a project loaded and communication running, the REST API is available automatically. The server window has a **🌐 Browser** button that opens the API in your browser.
+When FenixServer starts with a project loaded and communication running, the REST API is available automatically. The server window has a **🌐 Browser** button that opens the API in your browser.
 
-For the full server app guide, see **[FenixServerS7 User Guide](FenixServerS7.md)**.
+For the full server app guide, see **[FenixServer User Guide](FenixServer.md)**.
 
 ---
 
 ## 1. Before You Start
 
-1. **FenixServerS7** must be running with a project loaded.
+1. **FenixServer** must be running with a project loaded.
 2. Communication drivers must be **started** (▶ Start).
 3. Default address: `http://localhost:80` (port is set in the project configuration).
 
@@ -87,7 +87,7 @@ GET http://localhost:80/health
 ```
 GET http://localhost:80/
 ```
-→ `{"app": "FenixServer", "status": "running", "health": "/health"}`
+→ `{"app": "FenixServer.Api", "status": "running", "health": "/health"}`
 
 ---
 
@@ -292,7 +292,7 @@ fetch("http://localhost:80/api/tags/Pump_Running?value=0", { method: "PUT" });
 
 ## How It Works
 
-The REST API is an ASP.NET Core app embedded in FenixServerS7 — no IIS, no separate process. Key points:
+The REST API is an ASP.NET Core app embedded in FenixServer — no IIS, no separate process. Key points:
 
 - **CORS** fully open (`AllowAnyOrigin`) — any browser dashboard can call the API.
 - **Port** configured in the project settings, default 80.
